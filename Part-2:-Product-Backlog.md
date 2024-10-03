@@ -26,10 +26,9 @@
 * US 02.02.02
 
 ## 7. User Profile
-* US 01.02.01
-* US 01.02.02
-* US 01.03.02
-* US 01.03.03
-* 
+* [US 01.02.01](https://github.com/CMPUT301F24employ/employ-events/issues/3)
+* [US 01.02.02](https://github.com/CMPUT301F24employ/employ-events/issues/4)
+* [US 01.03.02](https://github.com/CMPUT301F24employ/employ-events/issues/6)
+* [US 01.03.03](https://github.com/CMPUT301F24employ/employ-events/issues/7)
 
 
