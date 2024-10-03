@@ -1,14 +1,14 @@
 ## 1. Pooling System
-* US 01.05.01
+* [US 01.05.01](https://github.com/CMPUT301F24employ/employ-events/issues/11)
 * US 02.05.03
 * 
 
 ## 2. QR Code Scanning
-* US 01.06.01
-* US 01.06.02
-* US 02.01.01
-* US 02.01.04
-* US 03.03.02
+* [US 01.06.01](https://github.com/CMPUT301F24employ/employ-events/issues/14)
+* [US 01.06.02](https://github.com/CMPUT301F24employ/employ-events/issues/15)
+* [US 02.01.01](https://github.com/CMPUT301F24employ/employ-events/issues/17)
+* [US 02.01.04](https://github.com/CMPUT301F24employ/employ-events/issues/18)
+* [US 03.03.02](https://github.com/CMPUT301F24employ/employ-events/issues/37)
 
 ## 3. Firebase Integration
 
@@ -17,7 +17,7 @@
 
 
 ## 5. Image Upload
-* US 01.03.01
+* [US 01.03.01](https://github.com/CMPUT301F24employ/employ-events/issues/5)
 * US 02.04.01
 * US 02.04.02
 
