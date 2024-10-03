@@ -4,11 +4,11 @@
 
 ## Project Milestone:
 
-**Part 1:**
+### Part 1:
 
 [Team](https://github.com/CMPUT301F24employ/employ-events/blob/main/doc/team.txt)
 
-**Part 2:**
+### Part 2:
 
 [Product Backlog](https://github.com/orgs/CMPUT301F24employ/projects/1)
 
