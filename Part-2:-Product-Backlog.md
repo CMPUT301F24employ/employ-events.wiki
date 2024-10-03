@@ -23,7 +23,7 @@
 
 
 ## 6. Geolocation Verification (optional)
-US 02.02.02
+* US 02.02.02
 
 ## 7. User Profile
 * US 01.02.01
