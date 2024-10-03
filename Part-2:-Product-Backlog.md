@@ -1,8 +1,14 @@
 ## 1. Pooling System
-
+* US 01.05.01
+* US 02.05.03
+* 
 
 ## 2. QR Code Scanning
-
+* US 01.06.01
+* US 01.06.02
+* US 02.01.01
+* US 02.01.04
+* US 03.03.02
 
 ## 3. Firebase Integration
 
@@ -11,6 +17,19 @@
 
 
 ## 5. Image Upload
+* US 01.03.01
+* US 02.04.01
+* US 02.04.02
 
 
 ## 6. Geolocation Verification (optional)
+US 02.02.02
+
+## 7. User Profile
+* US 01.02.01
+* US 01.02.02
+* US 01.03.02
+* US 01.03.03
+* 
+
+
