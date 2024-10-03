@@ -3,12 +3,12 @@
 ***
 | employ |
 | ------- |
-| Tina L. |
-| Connor R. |
-| Aasvi K. |
 | Aaron C. |
-| Sahara K. |
+| Aasvi K. |
+| Connor R. |
 | Jasleen G. |
+| Sahara K. |
+| Tina L. |
 
 [Team Planning](https://github.com/orgs/CMPUT301F24employ/projects/1)
 
