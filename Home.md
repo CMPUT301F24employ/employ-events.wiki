@@ -2,7 +2,7 @@
 
 ***
 
-## Project Milestone:
+## Project Milestones:
 
 ### Part 1:
 
@@ -10,7 +10,7 @@
 
 ### Part 2:
 
-[Product Backlog](https://github.com/orgs/CMPUT301F24employ/projects/1)
+[Product Backlog](https://github.com/CMPUT301F24employ/employ-events/wiki/Part-2:-Product-Backlog)
 
 CRC Cards
 
