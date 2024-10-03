@@ -1,6 +1,9 @@
 # Welcome to the employ-events wiki!
 
 ***
+[Team Planning](https://github.com/orgs/CMPUT301F24employ/projects/1)
+
+***
 
 ## Project Milestones:
 
