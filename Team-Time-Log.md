@@ -1,0 +1,42 @@
+# Time Spent By Team
+
+## Meetings
+| MM/DD/YY | Members | Time Spent |
+| -------- | ------- | ---------- |
+| 10/03/24 | Everyone | 3 Hours |
+
+
+
+## Individual Tasks
+### Aaronplayz14 / Aaron C.
+
+| MM/DD/YY | Task | Time Spent |
+| -------- | ---- | ---------- |
+
+### Aasvi-Kochhar / Aasvi K.
+
+| MM/DD/YY | Task | Time Spent |
+| -------- | ---- | ---------- |
+
+### ConRobi / Connor R.
+
+| MM/DD/YY | Task | Time Spent |
+| -------- | ---- | ---------- |
+
+### jasleeng16 / Jasleen G.
+
+| MM/DD/YY | Task | Time Spent |
+| -------- | ---- | ---------- |
+
+### saharaKaulPersonal / Sahara K.
+
+| MM/DD/YY | Task | Time Spent |
+| -------- | ---- | ---------- |
+
+### tina-machi / Tina L.
+
+| MM/DD/YY | Task | Time Spent |
+| -------- | ---- | ---------- |
+| 10/01/24 | Create US's into Issues, Create Backlog (Team Planning), Create Wiki Home + Product Backlog Page| 3 Hours |
+| 10/04/24 | Work on a few Storyboard screens | 1 Hour |
+| 10/08/24 | Create Team Time Log Page / Template | 0.5 Hour |
