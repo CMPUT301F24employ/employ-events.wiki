@@ -3,7 +3,7 @@
 * Story points are allocated using the "flying fingers" method (values 1-5).
 * Risk is assigned using values low, medium, and high.
 
-
+![image](https://github.com/user-attachments/assets/bad1114a-680b-4cbf-a6d9-58fbd90b739f)
 
 ## 1. Pooling System
 * [US 01.05.01](https://github.com/CMPUT301F24employ/employ-events/issues/11)
