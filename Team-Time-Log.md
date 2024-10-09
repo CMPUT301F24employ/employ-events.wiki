@@ -42,3 +42,4 @@
 | 10/01/24 | Create US's into Issues, Create Backlog (Team Planning), Create Wiki Home + Product Backlog Page| 3 Hours |
 | 10/04/24 | Work on a few Storyboard screens | 1 Hour |
 | 10/08/24 | Create Team Time Log Page / Template | 0.5 Hour |
+| 10/09/24 | Update Each Issue with an "Acceptance Criteria" and estimated story-points and risk level. Updated Backlog Page to reflect changes and information about how the Backlog was created. | 2 Hours |
