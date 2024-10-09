@@ -1,14 +1,14 @@
 # Welcome to the employ-events wiki!
 
 ***
-| employ |
-| ------- |
-| Aaron C. |
-| Aasvi K. |
-| Connor R. |
-| Jasleen G. |
-| Sahara K. |
-| Tina L. |
+| Name | ccid |
+| ---- | ---- |
+| Aaron C. | achiu3 |
+| Aasvi K. | aasvi |
+| Connor R. | cjrobin1 |
+| Jasleen G. | jkgill5 |
+| Sahara K. | sahara |
+| Tina L. | tle3 |
 
 [Team Planning](https://github.com/orgs/CMPUT301F24employ/projects/1)
 
