@@ -1,3 +1,10 @@
+# Project Part 2: Backlog
+
+* Story points are allocated using the "flying fingers" method (values 1-5).
+* Risk is assigned using values low, medium, and high.
+
+
+
 ## 1. Pooling System
 * [US 01.05.01](https://github.com/CMPUT301F24employ/employ-events/issues/11)
 * US 02.05.03
