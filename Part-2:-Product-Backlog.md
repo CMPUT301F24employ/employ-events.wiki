@@ -2,6 +2,7 @@
 
 * Story points are allocated using the "flying fingers" method (values 1-5).
 * Risk is assigned using values low, medium, and high.
+* Acceptance Criteria are described for each user story and are subject to change. These are the criteria that must be met to be considered complete.
 
 User stories are initially used to create individual [Issues](https://github.com/CMPUT301F24employ/employ-events/issues?page=2&q=is%3Aissue+is%3Aopen) that are used in the Backlog.
 
