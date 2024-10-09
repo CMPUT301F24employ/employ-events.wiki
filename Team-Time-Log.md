@@ -1,9 +1,11 @@
 # Time Spent By Team
 
 ## Meetings
-| MM/DD/YY | Members | Time Spent |
-| -------- | ------- | ---------- |
-| 10/03/24 | Everyone | 3 Hours |
+| MM/DD/YY | Members | Time Spent | Task |
+| -------- | ------- | ---------- | ---- |
+| 10/03/24 | Everyone | 3 Hours | Planned everything out and laid the groundwork |
+| 10/03/24 | Connor, Jasleen, Sahara, Aasvi | 1.5 Hours | Worked on screens in the storyboard |
+             
 
 
 
