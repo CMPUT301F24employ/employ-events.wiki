@@ -14,6 +14,8 @@
 
 | MM/DD/YY | Task | Time Spent |
 | -------- | ---- | ---------- |
+| 10/07/24 | Worked on screens in the storyboard | 2 Hours |
+| 10/08/24 | Worked on screens in the storyboard | 0.5 Hours |
 
 ### Aasvi-Kochhar / Aasvi K.
 
