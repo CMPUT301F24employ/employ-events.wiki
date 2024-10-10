@@ -31,6 +31,7 @@
 
 | MM/DD/YY | Task | Time Spent |
 | -------- | ---- | ---------- |
+| 10/07/24 | Worked on storyboard screens on Figma| 1.5 Hours |
 
 ### saharaKaulPersonal / Sahara K.
 
