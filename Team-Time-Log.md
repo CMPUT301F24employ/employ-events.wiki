@@ -47,4 +47,4 @@
 | 10/08/24 | Create Team Time Log Page / Template | 0.5 Hour |
 | 10/09/24 | Update Each Issue with an "Acceptance Criteria" and estimated story-points and risk level. Updated Backlog Page to reflect changes and information about how the Backlog was created. | 2 Hours |
 | 10/11/24 | Updated Figma Screens to represent US more accurately + after clarified questions + created new screens + reorganized layout  | 1.5 Hours |
-| 10/12/24 | Updated Figma Screens to add in missing Event Details Inputs/Text Views, Notifications Screen, Edit Entrant Unjoin Waiting List | 1.5 Hours | 
+| 10/12/24 | Updated Figma Screens to add in missing Event Details Inputs/Text Views, Notifications Screen, Edit Entrant Unjoin Waiting List, Adjust Issues to updated US | 1.5 Hours | 
