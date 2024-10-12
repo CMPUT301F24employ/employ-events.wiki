@@ -46,3 +46,4 @@
 | 10/04/24 | Work on a few Storyboard screens | 1 Hour |
 | 10/08/24 | Create Team Time Log Page / Template | 0.5 Hour |
 | 10/09/24 | Update Each Issue with an "Acceptance Criteria" and estimated story-points and risk level. Updated Backlog Page to reflect changes and information about how the Backlog was created. | 2 Hours |
+| 10/11/24 | Updated Figma Screens to represent US more accurately + after clarified questions + created new screens + reorganized layout  | 1.5 Hours |
