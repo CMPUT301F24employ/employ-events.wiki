@@ -19,4 +19,26 @@ Views events
 Search events 
 Scans QR code | 
 
+| Organizer || 
+| ---- | ------------- |
+| Responsibilities | Collaborators | 
+| -create a new event | Event |
+-generate QR code for new event | EditProfileFragment | 
+-store QR code | Facility |
+-view list of entrants on waiting list | AddEventFragment | 
+-view map of where entrants joined | Views | 
+-have option to limit waiting list | EditEventFragment |
+-add poster for event | SendNotifications | 
+-edit/delete current poster for event | GenerateChosen | 
+-send notification to chosen entrants for events | ReplaceCancelled | 
+-get system to sample a certain number of attendees | Entrant |
+-draw replacements if chosen entrants decline | CancelEntrant | 
+-view a list of all chosen entrants | ViewEventFragment |
+-view a list of all cancelled entrants | Profile | 
+-view list of entrants enrolled for the event
+-cancel entrants that declined to enroll
+-send notification to those on waiting list
+-send notification to those selected
+-send notification to those who cancelled|
+
 
