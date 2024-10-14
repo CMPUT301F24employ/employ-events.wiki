@@ -72,4 +72,9 @@ Scans QR code |
 | | Organizer | 
 | | Event |
 
-
+| Facility || 
+| ---- | ------------- | 
+| Responsibilities | Collaborators | 
+| -containts the location at which the event will be held | Organizer
+-run by the organizer of the event that is being held there | Administrator |
+| | Event | 
