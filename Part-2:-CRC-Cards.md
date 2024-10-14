@@ -9,7 +9,7 @@
 | Entrant | |
 | ---- | ------------- |
 | Responsibilities | Collaborators |
-|-signs up for events
+|-signs up for events | Entrant, Organizer, Administrator |
 -join/unjoin event waiting list
 -edits/views profile 
 -provides email/phone number 
@@ -17,6 +17,6 @@
 -accepts/decline invitations
 -views events
 -search events
--scans QR code | Entrant, Organizer, Administrator |
+-scans QR code 
 
 
