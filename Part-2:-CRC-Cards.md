@@ -78,3 +78,12 @@ Scans QR code |
 | -containts the location at which the event will be held | Organizer
 -run by the organizer of the event that is being held there | Administrator |
 | | Event | 
+
+
+| Profile || 
+| ---- | ------------- | 
+| Responsibilities | Collaborators | 
+| -contains the information about users, like their username, their user ID, their notification status, email address,  phone number | Organizer |
+| | Entrant | 
+| | Administrator | 
+| | EditProfileFragment | 
