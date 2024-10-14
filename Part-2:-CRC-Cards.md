@@ -15,7 +15,7 @@ Edits/views profile | Invitation |
 Provides email/phone number | ViewEventFragment | 
 Receives/disable notifications | RegisterFragment |
 Accepts/decline invitations | Profile |
-Views events 
+Views events  |ViewProfileFragment |
 Search events 
 Scans QR code | 
 
@@ -35,7 +35,7 @@ Scans QR code |
 -draw replacements if chosen entrants decline | CancelEntrant | 
 -view a list of all chosen entrants | ViewEventFragment |
 -view a list of all cancelled entrants | Profile | 
--view list of entrants enrolled for the event
+-view list of entrants enrolled for the event | ViewProfileFragment | 
 -cancel entrants that declined to enroll
 -send notification to those on waiting list
 -send notification to those selected
@@ -51,6 +51,7 @@ Scans QR code |
 -browses profiles | SearchAndView |
 -browses images | EditProfileFragment | 
 -removes facilities that violate app policy | ViewEventFragment| 
+| | ViewProfileFragment | 
 | | Profile |
 
 | Event || 
@@ -120,4 +121,36 @@ Scans QR code |
 -allows organizer to view entrants who have been chosen for  the event 
 -allows organizer to view entrants who have been selected and accepted the invitation to the event 
 -allows organizer to choose what they want to view | 
+
+| ViewEventFragment|| 
+| ---- | ------------- | 
+| Responsibilities | Collaborators | 
+|-contains the view of the event, like the event date, details, image and finally, allows them to sign up for events  | Entrant |
+| | Organizer | 
+| | Administrator | 
+| | RegisterFragment | 
+| | Event | 
+
+| ViewProfileFragment|| 
+| ---- | ------------- | 
+| Responsibilities | Collaborators | 
+|-contains the view of the profile, like notification status, number, email etc | Profile | 
+| | EditProfileFragment | 
+
+| RegisterFragment|| 
+| ---- | ------------- | 
+| Responsibilities | Collaborators | 
+|-enables entrants to register for the events they want to| Entrant | 
+| | ViewEventFragment | 
+| | Event | 
+
+| Invitation|| 
+| ---- | ------------- | 
+| Responsibilities | Collaborators | 
+|-notifies selected entrants that they have been selected and gives them the opportunity to accept the invitation, decline the invitation, or cancel the invitation (which adds them to the proper list--> waiting list, selected list, cancelled list)| Entrant | 
+| | Organizer | 
+| | GenerateChosen | 
+| | Event | 
+
+
 
