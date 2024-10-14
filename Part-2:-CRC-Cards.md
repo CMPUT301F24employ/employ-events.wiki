@@ -5,3 +5,18 @@
 | Stores user roles (entrant, organizer, administrator) | Entrant, Organizer, Administrator |
 | Stores user profile image | |
 | Stores notification status | SendNotifications |
+
+| Entrant | |
+| ---- | ------------- |
+| Responsibilities | Collaborators |
+|-signs up for events
+-join/unjoin event waiting list
+-edits/views profile 
+-provides email/phone number 
+-receives/disable notifications
+-accepts/decline invitations
+-views events
+-search events
+-scans QR code | Entrant, Organizer, Administrator |
+
+
