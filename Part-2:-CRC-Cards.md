@@ -9,10 +9,10 @@
 | Entrant | |
 | ---- | ------------- |
 | Responsibilities | Collaborators |
-|-signs up for events | Entrant, Organizer, Administrator |
--join/unjoin event waiting list
--edits/views profile 
--provides email/phone number 
+|-signs up for events | Entrant |
+-join/unjoin event waiting list | Organizer |
+-edits/views profile | Administrator |
+-provides email/phone number | Event |
 -receives/disable notifications
 -accepts/decline invitations
 -views events
