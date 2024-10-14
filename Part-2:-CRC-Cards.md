@@ -53,3 +53,23 @@ Scans QR code |
 -removes facilities that violate app policy | ViewEventFragment| 
 | | Profile |
 
+| Event || 
+| ---- | ------------- | 
+| Responsibilities | Collaborators | 
+| -tracks event date | Entrant |
+-stores facility | Organizer |
+-tracks those registered for event | GenerateChosen | 
+-stores event description | Facility |
+-stores event waiting list | AddEventFragment | 
+-stores entrants who  have been chosen | EditEventFragment |
+-stores event image |
+
+
+| GenerateChosen || 
+| ---- | ------------- | 
+| Responsibilities | Collaborators | 
+| -chooses a select amount of entratnts at random and generate a list | Entrant | 
+| | Organizer | 
+| | Event |
+
+
