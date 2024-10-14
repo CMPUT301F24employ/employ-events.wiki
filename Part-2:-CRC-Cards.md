@@ -1,9 +1,9 @@
 | User | |
 | ---- | ------------- |
 | Responsibilities | Collaborators |
-| Stores account information (name, email, phone number ) | Entrant, Organizer, Administrator |
-| Stores user roles (entrant, organizer, administrator) | Entrant, Organizer, Administrator |
-| Stores user profile image | |
+| Stores account information (name, email, phone number ) | Entrant |
+| Stores user roles (entrant, organizer, administrator) | Organizer |
+| Stores user profile image | Administrator |
 | Stores notification status | SendNotifications |
 
 | Entrant | |
