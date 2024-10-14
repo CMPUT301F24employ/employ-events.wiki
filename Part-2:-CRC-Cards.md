@@ -9,12 +9,7 @@
 | Entrant | |
 | ---- | ------------- |
 | Responsibilities | Collaborators |
-|Signs up for events | Event
-EditProfileFragment
-Inivitation 
-ViewEventFragment
-RegisterFragment
-Profile|
+|Signs up for events 
 Join/unjoin event waiting list 
 Edits/views profile 
 Provides email/phone number 
@@ -22,6 +17,11 @@ Receives/disable notifications
 Accepts/decline invitations 
 Views events 
 Search events 
-Scans QR code | 
+Scans QR code | | Event
+EditProfileFragment
+Inivitation 
+ViewEventFragment
+RegisterFragment
+Profile |
 
 
