@@ -41,4 +41,15 @@ Scans QR code |
 -send notification to those selected
 -send notification to those who cancelled|
 
+| Administrator || 
+| ---- | ------------- |
+| Responsibilities | Collaborators | 
+|-removes events | Event | 
+-removes profiles | Organizer |
+-removes QR codes | Entrant | 
+-browses events | RemoveClass | 
+-browses profiles | SearchAndView |
+-browses images | EditProfileFragment | 
+-removes facilities that violate app policy | ViewEventFragment| 
+| | Profile |
 
