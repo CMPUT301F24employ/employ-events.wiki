@@ -9,14 +9,19 @@
 | Entrant | |
 | ---- | ------------- |
 | Responsibilities | Collaborators |
-|-signs up for events | Entrant |
--join/unjoin event waiting list | Organizer |
--edits/views profile | Administrator |
--provides email/phone number | Event |
--receives/disable notifications
--accepts/decline invitations
--views events
--search events
--scans QR code 
+|Signs up for events | Event
+EditProfileFragment
+Inivitation 
+ViewEventFragment
+RegisterFragment
+Profile|
+Join/unjoin event waiting list 
+Edits/views profile 
+Provides email/phone number 
+Receives/disable notifications 
+Accepts/decline invitations 
+Views events 
+Search events 
+Scans QR code | 
 
 
