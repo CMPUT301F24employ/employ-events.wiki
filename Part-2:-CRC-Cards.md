@@ -62,7 +62,7 @@ Scans QR code |
 -stores event description | Facility |
 -stores event waiting list | AddEventFragment | 
 -stores entrants who  have been chosen | EditEventFragment |
--stores event image |
+-stores event image | ViewEventFragment
 
 
 | GenerateChosen || 
@@ -87,3 +87,37 @@ Scans QR code |
 | | Entrant | 
 | | Administrator | 
 | | EditProfileFragment | 
+| | ViewProfileFragment
+
+
+| AddEventFragment || 
+| ---- | ------------- | 
+| Responsibilities | Collaborators | 
+| -allows organizer to add event and gets the facility, event description and event name (and a poster if desired) | Event |
+| | Organizers | 
+| | Facility | 
+
+| EditEventFragment || 
+| ---- | ------------- | 
+| Responsibilities | Collaborators | 
+| -allows organizer to edit event they currently have, including editing poster, event name, description and facility | Event |
+| | Organizer | 
+| | Facility | 
+
+| EditProfileFragment || 
+| ---- | ------------- | 
+| Responsibilities | Collaborators | 
+| -allows users to edit their profile, meaning they can add a profile picture, edit their phone number and email, and change their notification status | Event | 
+| | Organizer | 
+| | Administrator | 
+
+| Views|| 
+| ---- | ------------- | 
+| Responsibilities | Collaborators | 
+| -allows organizer to view map of where the entrants who have joined the waiting list | Entrant |
+-allows organizer to view entrants who have registered to join the waiting list for a particular event | Organizer | 
+-allows organizer to view entrants who they have cancelled/have cancelled themselves from the event | Event | 
+-allows organizer to view entrants who have been chosen for  the event 
+-allows organizer to view entrants who have been selected and accepted the invitation to the event 
+-allows organizer to choose what they want to view | 
+
