@@ -152,5 +152,40 @@ Scans QR code |
 | | GenerateChosen | 
 | | Event | 
 
+| SendNotifications|| 
+| ---- | ------------- |
+| Responsibilities | Collaborators | 
+|-allows organizers to send notifications of their choice to a group of entrants who are either on their event's waiting list, on their event's chosen list, or on their event's cancelled list | Entrant |
+| | Organizer | 
+| | Event | 
 
+| ReplaceCancelled|| 
+| ---- | ------------- |
+| Responsibilities | Collaborators | 
+|-replaces the entrants who were chosen for an event, but choose not to attend/decline their invitation | Entrant | 
+| | Organizer | 
+| | GenerateChosen | 
+| | Event | 
 
+| CancelEntrant|| 
+| ---- | ------------- |
+| Responsibilities | Collaborators | 
+|-allows organizer to  cancel specific selected entrants| Entrant | 
+| | Organizer | 
+| | Event| 
+
+| SearchAndView|| 
+| ---- | ------------- |
+| Responsibilities | Collaborators | 
+|-allows administrator to search and/or browse specific events | Event |
+-allows administrator to search and/or browse specific profile | ViewEventFragment |
+-allows administrator to search and/or browse images used in the app | Profile| 
+| | ViewProfileFragment | 
+
+| RemoveClass|| 
+| ---- | ------------- |
+| Responsibilities | Collaborators | 
+|-allows administrator to remove specific events from the app  | Entrant |
+-allows administrator to remove specific profiles of entrants and/or organizers from the app | Event |
+-allows administrator to remove specific images from the app | Profile| 
+-allows administrator to remove QR code from app and database | Organizer | 
