@@ -141,14 +141,14 @@
 | SearchAndView|| 
 | ---- | ------------- |
 | Responsibilities | Collaborators | 
-| Browse or search for events | Event |
-| Browse or search for user profiles | ViewEventFragment |
-| Browse images | Profile, ViewProfileFragment | 
+| Browse events | Event, Admin |
+| Browse or search for user profiles | ViewEventFragment, Admin |
+| Browse images | Profile, ViewProfileFragment, Admin | 
 
 | RemoveClass|| 
 | ---- | ------------- |
 | Responsibilities | Collaborators | 
-| Remove events | Event |
-| Remove user profiles | Profile |
-| Remove images | Entrant | 
-| Remove QR code hash data | Organizer | 
+| Remove events | Event, Admin |
+| Remove user profiles | Profile, Admin |
+| Remove images | Entrant, Admin | 
+| Remove QR code hash data | Organizer, Admin | 
