@@ -24,6 +24,6 @@
 
 [Product Backlog](https://github.com/CMPUT301F24employ/employ-events/wiki/Part-2:-Product-Backlog)
 
-CRC Cards
+[CRC Cards](https://github.com/CMPUT301F24employ/employ-events/wiki/Part-2:-CRC-Cards)
 
-User Interface Mockups and Storyboard Sequences
+[User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F24employ/employ-events/wiki/Part-2:-Storyboard)
