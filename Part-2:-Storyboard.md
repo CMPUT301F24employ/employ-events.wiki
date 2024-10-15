@@ -1,10 +1,12 @@
 # Entire Storyboard
 * The arrow transitions are colour-coded: (blue for entrant, green for organizer, red for administrator)
+
 ![image](https://github.com/user-attachments/assets/27e90811-fb01-42ec-bc76-8a35278ccee7)
 
 
 
 # Entrant
+* Includes: Home screen, View notifications screen, View/Edit profile screen, Scan QR code screen, View/Join event from QR code screen, View registered events screen, Event Details join screen, and Event details leave screen.
 ![image](https://github.com/user-attachments/assets/062f9741-e65d-4dbf-b2a2-39e671fb5d40)
 
 
