@@ -37,6 +37,7 @@
 ### saharaKaulPersonal / Sahara K.
 
 | MM/DD/YY | Task | Time Spent |
+| -------- | ---- | ---------- |
 | 10/04/24 | Started creating CRC cards | 1hour |
 | 10/06/24 | Worked on creating CRC cards | 1hour |
 | 10/10/24 | Finished creating sketches of CRC cards | 2hour |
