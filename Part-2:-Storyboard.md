@@ -1,4 +1,5 @@
 # Entire Storyboard
+* The arrow transitions are colour-coded: (blue for entrant, green for organizer, red for administrator)
 ![image](https://github.com/user-attachments/assets/27e90811-fb01-42ec-bc76-8a35278ccee7)
 
 
