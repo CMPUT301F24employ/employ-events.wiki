@@ -35,6 +35,8 @@
 | MM/DD/YY | Task | Time Spent |
 | -------- | ---- | ---------- |
 | 10/07/24 | Worked on storyboard screens on Figma| 1.5 Hours |
+| 10/09/24 | Worked on storyboard screens on Figma| 0.5 Hours |
+| 10/14/24 | Worked on and edited storyboard screens on Figma. Then, uploaded them onto git.| 2 Hours |
 
 ### saharaKaulPersonal / Sahara K.
 
