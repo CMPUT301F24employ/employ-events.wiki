@@ -9,23 +9,23 @@
 | Entrant | |
 | ---- | ------------- |
 | Responsibilities | Collaborators |
-|Signs up for events | Event |
-Join/unjoin event waiting list | EditProfileFragment | 
-Edits/views profile | Invitation | 
-Provides email/phone number | ViewEventFragment | 
-Receives/disable notifications | RegisterFragment |
-Accepts/decline invitations | Profile |
-Views events  |ViewProfileFragment |
-Search events 
-Scans QR code | 
+| Signs up for events | Event |
+| Join/unjoin event waiting list | EditProfileFragment | 
+| Edits/views profile | Invitation | 
+| Provides email/phone number | ViewEventFragment | 
+| Receives/disable notifications | RegisterFragment |
+| Accepts/decline invitations | Profile |
+| Views events  |ViewProfileFragment |
+| Search events | |
+| Scans QR code | |
 
 | Organizer || 
 | ---- | ------------- |
 | Responsibilities | Collaborators | 
 | -create a new event | Event |
--generate QR code for new event | EditProfileFragment | 
--store QR code | Facility |
--view list of entrants on waiting list | AddEventFragment | 
+| -generate QR code for new event | EditProfileFragment | 
+| -store QR code | Facility |
+| -view list of entrants on waiting list | AddEventFragment | 
 -view map of where entrants joined | Views | 
 -have option to limit waiting list | EditEventFragment |
 -add poster for event | SendNotifications | 
@@ -38,7 +38,7 @@ Scans QR code |
 -view list of entrants enrolled for the event | ViewProfileFragment | 
 -cancel entrants that declined to enroll
 -send notification to those on waiting list
--send notification to those selected
+-send notification to those selected 
 -send notification to those who cancelled|
 
 | Administrator || 
@@ -170,22 +170,19 @@ Scans QR code |
 | CancelEntrant|| 
 | ---- | ------------- |
 | Responsibilities | Collaborators | 
-|-allows organizer to  cancel specific selected entrants| Entrant | 
-| | Organizer | 
-| | Event| 
+| Cancel specific selected entrants| Entrant, Organizer, Event | 
 
 | SearchAndView|| 
 | ---- | ------------- |
 | Responsibilities | Collaborators | 
-|-allows administrator to search and/or browse specific events | Event |
--allows administrator to search and/or browse specific profile | ViewEventFragment |
--allows administrator to search and/or browse images used in the app | Profile| 
-| | ViewProfileFragment | 
+| Browse or search for events | Event |
+| Browse or search for user profiles | ViewEventFragment |
+| Browse images | Profile, ViewProfileFragment | 
 
 | RemoveClass|| 
 | ---- | ------------- |
 | Responsibilities | Collaborators | 
-|-allows administrator to remove specific events from the app  | Entrant |
--allows administrator to remove specific profiles of entrants and/or organizers from the app | Event |
--allows administrator to remove specific images from the app | Profile| 
--allows administrator to remove QR code from app and database | Organizer | 
+| Remove events | Entrant |
+| Remove user profiles | Event |
+| Remove images | Profile | 
+| Remove QR code hash data | Organizer | 
