@@ -9,8 +9,7 @@
 
 # Entrant
 * Includes: Home screen, View Notifications screen, View & Edit Profile screen, Scan QR code screen, View & Join Event from QR Code screen, View Registered Events screen, and Event Details Join & leave screen.
-
-<img width="726" alt="Screenshot 2024-10-14 at 9 40 08 PM" src="https://github.com/user-attachments/assets/90b8a9bb-70a5-4935-902a-a76b6f629fa4">
+<img width="586" alt="Screenshot 2024-10-15 at 2 43 37 PM" src="https://github.com/user-attachments/assets/14d7535c-95e7-49c8-957e-59b183612934">
 
 
 # Organizer
