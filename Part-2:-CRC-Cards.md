@@ -57,6 +57,7 @@
 | ---- | ------------- | 
 | Responsibilities | Collaborators | 
 | Randomly sample specified amount of entrants from the waiting list | Entrant, Organizer, Event |
+-replaces the entrants who were chosen for an event, but choose not to attend/decline their invitation|
 
 | Facility || 
 | ---- | ------------- | 
@@ -143,13 +144,7 @@
 | | Organizer | 
 | | Event | 
 
-| ReplaceCancelled|| 
-| ---- | ------------- |
-| Responsibilities | Collaborators | 
-|-replaces the entrants who were chosen for an event, but choose not to attend/decline their invitation | Entrant | 
-| | Organizer | 
-| | GenerateChosen | 
-| | Event | 
+
 
 | CancelEntrant|| 
 | ---- | ------------- |
@@ -166,7 +161,7 @@
 | RemoveClass|| 
 | ---- | ------------- |
 | Responsibilities | Collaborators | 
-| Remove events | Entrant |
-| Remove user profiles | Event |
-| Remove images | Profile | 
+| Remove events | Event |
+| Remove user profiles | Profile |
+| Remove images | Entrant | 
 | Remove QR code hash data | Organizer | 
