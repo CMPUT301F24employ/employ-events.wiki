@@ -140,10 +140,7 @@
 | SendNotifications|| 
 | ---- | ------------- |
 | Responsibilities | Collaborators | 
-|-allows organizers to send notifications of their choice to a group of entrants who are either on their event's waiting list, on their event's chosen list, or on their event's cancelled list | Entrant |
-| | Organizer | 
-| | Event | 
-
+| Send notifications to specified audience | Entrant, Organizer, Admin, Event, Facility |
 
 
 | CancelEntrant|| 
