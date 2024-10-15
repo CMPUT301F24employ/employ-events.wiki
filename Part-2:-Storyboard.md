@@ -23,7 +23,6 @@
 # Admin
 * Includes: Admin Home screen, Admin Events List screen, Admin Event Details screen, Admin Actions dialog, Admin Users List screen, Manage Facility screen, Admin User Profile screen, Admin Images screen, and Scan QR Code screen.
 
-![image](https://github.com/user-attachments/assets/9ed6955b-08dd-4b8c-88e4-a51720b68111)
-# ![](file:///Users/jasleen/Desktop/Screenshot%202024-10-14%20at%209.37.05%E2%80%AFPM.png)
+<img width="900" alt="Screenshot 2024-10-14 at 9 37 05 PM" src="https://github.com/user-attachments/assets/fd26440f-113f-4dcb-bf69-45609f1818d5">
 
 
