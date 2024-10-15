@@ -23,7 +23,10 @@
 
 
 # Closeups of Screens
-<img width="636" alt="Screenshot 2024-10-15 at 3 12 18 PM" src="https://github.com/user-attachments/assets/66c89d86-3a68-45d8-9e6d-eac7792a4580">
-<img width="400" alt="Screenshot 2024-10-15 at 3 13 36 PM" src="https://github.com/user-attachments/assets/7e59539a-1264-4a1e-a636-af26a8240d45">
-<img width="319" alt="Screenshot 2024-10-15 at 3 15 15 PM" src="https://github.com/user-attachments/assets/59a3e77c-6b98-4083-8b69-e5da918719da">
-<img width="331" alt="Screenshot 2024-10-15 at 3 16 34 PM" src="https://github.com/user-attachments/assets/22f12c1e-ea90-4931-8454-51fbe439725c">
+<img width="1375" alt="Screenshot 2024-10-15 at 3 24 48 PM" src="https://github.com/user-attachments/assets/d9c7a402-c1a2-406e-8e77-499711acfcf1">
+<img width="1085" alt="Screenshot 2024-10-15 at 3 25 25 PM" src="https://github.com/user-attachments/assets/af56752e-d685-4db8-abb8-6b4b3eb57524">
+<img width="465" alt="Screenshot 2024-10-15 at 3 25 36 PM" src="https://github.com/user-attachments/assets/6199a33f-c27d-4a14-b80f-78d2779e8d2f">
+<img width="817" alt="Screenshot 2024-10-15 at 3 26 31 PM" src="https://github.com/user-attachments/assets/4c23b7d9-f7d4-4dae-88e3-5d86bb58b21d">
+<img width="779" alt="Screenshot 2024-10-15 at 3 26 42 PM" src="https://github.com/user-attachments/assets/04f45d4f-60a3-443a-87fb-25f39dd2193d">
+<img width="310" alt="Screenshot 2024-10-15 at 3 26 47 PM" src="https://github.com/user-attachments/assets/fc362975-c50f-4401-afa7-2b08731a55a6">
+
