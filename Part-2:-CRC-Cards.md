@@ -1,10 +1,4 @@
-| User | |
-| ---- | ------------- |
-| Responsibilities | Collaborators |
-| Stores account information (name, email, phone number ) | Entrant |
-| Stores user roles (entrant, organizer, administrator) | Organizer |
-| Stores user profile image | Administrator |
-| Stores notification status | SendNotifications |
+
 
 | Entrant | |
 | ---- | ------------- |
@@ -57,33 +51,30 @@
 | Event || 
 | ---- | ------------- | 
 | Responsibilities | Collaborators | 
-| -tracks event date | Entrant |
--stores facility | Organizer |
--tracks those registered for event | GenerateChosen | 
--stores event description | Facility |
--stores event waiting list | AddEventFragment | 
--stores entrants who  have been chosen | EditEventFragment |
--stores event image | ViewEventFragment
-
+| Stores event date | Entrant |
+| Stores facility | Organizer |
+| Stores event registered users | GenerateChosen | 
+| Stores event description | Facility |
+| Stores event waiting list | AddEventFragment | 
+| Stores event chosen entrants | EditEventFragment |
+| Stores event poster | ViewEventFragment |
 
 | GenerateChosen || 
 | ---- | ------------- | 
 | Responsibilities | Collaborators | 
-| -chooses a select amount of entratnts at random and generate a list | Entrant | 
-| | Organizer | 
-| | Event |
+| Randomly sample specified amount of entrants from the waiting list | Entrant, Organizer, Event |
 
 | Facility || 
 | ---- | ------------- | 
 | Responsibilities | Collaborators | 
-| -containts the location at which the event will be held | Organizer
--run by the organizer of the event that is being held there | Administrator |
-| | Event | 
+| Stores the location at which the event will be held | Organizer
+| Stores the name of the facility | Organizer |
 
 
 | Profile || 
 | ---- | ------------- | 
 | Responsibilities | Collaborators | 
+| Contains user information ()
 | -contains the information about users, like their username, their user ID, their notification status, email address,  phone number | Organizer |
 | | Entrant | 
 | | Administrator | 
