@@ -110,32 +110,22 @@
 | ViewEventFragment|| 
 | ---- | ------------- | 
 | Responsibilities | Collaborators | 
-|-contains the view of the event, like the event date, details, image and finally, allows them to sign up for events  | Entrant |
-| | Organizer | 
-| | Administrator | 
-| | RegisterFragment | 
-| | Event | 
+| Contains the view of the event, like the event date, details, image and finally, allows them to sign up for events  | Entrant, Organizer, Administrator, RegisterFragment, Event | 
 
 | ViewProfileFragment|| 
 | ---- | ------------- | 
 | Responsibilities | Collaborators | 
-|-contains the view of the profile, like notification status, number, email etc | Profile | 
-| | EditProfileFragment | 
+| Contains the view of the profile, like notification status, number, email etc | Profile, EditProfileFragment | 
 
 | RegisterFragment|| 
 | ---- | ------------- | 
 | Responsibilities | Collaborators | 
-|-enables entrants to register for the events they want to| Entrant | 
-| | ViewEventFragment | 
-| | Event | 
+| Register for event | Entrant, ViewEventFragment, Event | 
 
 | Invitation|| 
 | ---- | ------------- | 
 | Responsibilities | Collaborators | 
-|-notifies selected entrants that they have been selected and gives them the opportunity to accept the invitation, decline the invitation, or cancel the invitation (which adds them to the proper list--> waiting list, selected list, cancelled list)| Entrant | 
-| | Organizer | 
-| | GenerateChosen | 
-| | Event | 
+| Accept/decline invitation to register for event | Entrant, Organizer, GenerateChosen, Event, SendNotifications | 
 
 | SendNotifications|| 
 | ---- | ------------- |
