@@ -4,6 +4,9 @@
 <img width="1459" alt="Screenshot 2024-10-14 at 9 44 25 PM" src="https://github.com/user-attachments/assets/ec0858d9-67cb-4d89-80a7-fc9958215fd9">
 
 
+# Entire Storyboard Without Arrows
+<img width="1385" alt="Screenshot 2024-10-15 at 1 09 46 PM" src="https://github.com/user-attachments/assets/3c010cc2-cf83-4eed-aeb8-27240c50e338">
+
 
 # Entrant
 * Includes: Home screen, View Notifications screen, View & Edit Profile screen, Scan QR code screen, View & Join Event from QR Code screen, View Registered Events screen, and Event Details Join & leave screen.
