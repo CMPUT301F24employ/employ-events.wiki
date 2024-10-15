@@ -26,6 +26,7 @@
 
 | MM/DD/YY | Task | Time Spent |
 | -------- | ---- | ---------- |
+| 10/14/24 | Created Storyboard Wiki page + grouped storyboard up by entrant, organizer, and admin + included what screens they can access | 1.0 Hours |
 
 ### jasleeng16 / Jasleen G.
 
