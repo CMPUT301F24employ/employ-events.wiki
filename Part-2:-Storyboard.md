@@ -12,8 +12,8 @@
 
 
 # Organizer
-![image](https://github.com/user-attachments/assets/07e4a5c2-3223-4c9c-9259-f19cfcaa2bbf)
 * Includes: Home screen, Create & Manage Facility screen, Create Event screen, Event Details screen, Event QR Code screen, Entrants Map screen, Edit Event screen, Event Entrants screen, and Send Notification screen.
+![image](https://github.com/user-attachments/assets/07e4a5c2-3223-4c9c-9259-f19cfcaa2bbf)
 
 
 
