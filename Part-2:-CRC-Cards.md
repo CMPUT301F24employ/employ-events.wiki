@@ -79,23 +79,17 @@
 | AddEventFragment || 
 | ---- | ------------- | 
 | Responsibilities | Collaborators | 
-| Add event - displaying input fields | Event |
-| | Organizers | 
-| | Facility | 
+| Add event - displaying input fields | Event, Organizers, Facility | 
 
 | EditEventFragment || 
 | ---- | ------------- | 
 | Responsibilities | Collaborators | 
-| Edit event - display alterable event information fields | Event |
-| | Organizer | 
-| | Facility | 
+| Edit event - display alterable event information fields | Event, Organizer, Facility | 
 
 | EditProfileFragment || 
 | ---- | ------------- | 
 | Responsibilities | Collaborators | 
-| Edit user profile - display alterable user information fields | Event | 
-| | Organizer | 
-| | Administrator | 
+| Edit user profile - display alterable user information fields | Event, Organizer, Administrator | 
 
 | Views|| 
 | ---- | ------------- | 
