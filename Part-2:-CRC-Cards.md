@@ -9,42 +9,36 @@
 | Provides email/phone number | ViewEventFragment | 
 | Receives/disable notifications | RegisterFragment |
 | Accepts/decline invitations | Profile |
-| Views events  |ViewProfileFragment |
-| Search events | |
+| Views event status | ViewProfileFragment |
 | Scans QR code | |
 
 | Organizer || 
 | ---- | ------------- |
 | Responsibilities | Collaborators | 
-| -create a new event | Event |
-| -generate QR code for new event | EditProfileFragment | 
-| -store QR code | Facility |
-| -view list of entrants on waiting list | AddEventFragment | 
--view map of where entrants joined | Views | 
--have option to limit waiting list | EditEventFragment |
--add poster for event | SendNotifications | 
--edit/delete current poster for event | GenerateChosen | 
--send notification to chosen entrants for events | ReplaceCancelled | 
--get system to sample a certain number of attendees | Entrant |
--draw replacements if chosen entrants decline | CancelEntrant | 
--view a list of all chosen entrants | ViewEventFragment |
--view a list of all cancelled entrants | Profile | 
--view list of entrants enrolled for the event | ViewProfileFragment | 
--cancel entrants that declined to enroll
--send notification to those on waiting list
--send notification to those selected 
--send notification to those who cancelled|
+| Create event | Event |
+| Generate QR code | EditProfileFragment | 
+| Store QR code | Facility |
+| Display lists of entrants | AddEventFragment | 
+| Display map of entrant join locations | Views | 
+| Optionally set waiting list capacity | EditEventFragment |
+| Upload event poster | SendNotifications | 
+| Remove event poster | GenerateChosen | 
+| Send notifications | ReplaceCancelled | 
+| Sample a specified number of attendees | Entrant |
+| Draw replacements | CancelEntrant | 
+| Cancel entrants |
+
 
 | Administrator || 
 | ---- | ------------- |
 | Responsibilities | Collaborators | 
-|-removes events | Event | 
--removes profiles | Organizer |
--removes QR codes | Entrant | 
--browses events | RemoveClass | 
--browses profiles | SearchAndView |
--browses images | EditProfileFragment | 
--removes facilities that violate app policy | ViewEventFragment| 
+| Removes events | Event | 
+| Removes profiles | Organizer |
+| Removes QR codes | Entrant | 
+| Browse events | RemoveClass | 
+| Browses profile | SearchAndView |
+| Browses images | EditProfileFragment | 
+| Removes facilities | ViewEventFragment| 
 | | ViewProfileFragment | 
 | | Profile |
 
