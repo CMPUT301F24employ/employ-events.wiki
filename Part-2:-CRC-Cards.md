@@ -74,12 +74,11 @@
 | Profile || 
 | ---- | ------------- | 
 | Responsibilities | Collaborators | 
-| Contains user information ()
-| -contains the information about users, like their username, their user ID, their notification status, email address,  phone number | Organizer |
-| | Entrant | 
-| | Administrator | 
-| | EditProfileFragment | 
-| | ViewProfileFragment
+| Stores account information (name, email, phone number ) | Entrant |
+| Stores user roles (entrant, organizer, administrator) | Entrant, Organizer, Admin |
+| Stores user profile image |  |
+| Stores notification status | SendNotifications |
+| Displays and Edits Profile Information | EditProfileFragment, ViewProfileFragment |
 
 
 | AddEventFragment || 
