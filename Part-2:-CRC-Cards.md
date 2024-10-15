@@ -57,7 +57,7 @@
 | ---- | ------------- | 
 | Responsibilities | Collaborators | 
 | Randomly sample specified amount of entrants from the waiting list | Entrant, Organizer, Event |
--replaces the entrants who were chosen for an event, but choose not to attend/decline their invitation|
+| Draw replacement entrants|
 
 | Facility || 
 | ---- | ------------- | 
@@ -79,33 +79,33 @@
 | AddEventFragment || 
 | ---- | ------------- | 
 | Responsibilities | Collaborators | 
-| -allows organizer to add event and gets the facility, event description and event name (and a poster if desired) | Event |
+| Add event - displaying input fields | Event |
 | | Organizers | 
 | | Facility | 
 
 | EditEventFragment || 
 | ---- | ------------- | 
 | Responsibilities | Collaborators | 
-| -allows organizer to edit event they currently have, including editing poster, event name, description and facility | Event |
+| Edit event - display alterable event information fields | Event |
 | | Organizer | 
 | | Facility | 
 
 | EditProfileFragment || 
 | ---- | ------------- | 
 | Responsibilities | Collaborators | 
-| -allows users to edit their profile, meaning they can add a profile picture, edit their phone number and email, and change their notification status | Event | 
+| Edit user profile - display alterable user information fields | Event | 
 | | Organizer | 
 | | Administrator | 
 
 | Views|| 
 | ---- | ------------- | 
 | Responsibilities | Collaborators | 
-| -allows organizer to view map of where the entrants who have joined the waiting list | Entrant |
--allows organizer to view entrants who have registered to join the waiting list for a particular event | Organizer | 
--allows organizer to view entrants who they have cancelled/have cancelled themselves from the event | Event | 
--allows organizer to view entrants who have been chosen for  the event 
--allows organizer to view entrants who have been selected and accepted the invitation to the event 
--allows organizer to choose what they want to view | 
+| View map of entrant join locations | Entrant |
+| View entrant waiting list | Organizer | 
+| View cancelled/declined entrants | Event | 
+| View chosen entrants |
+| View registered entrants |
+| Select entrant view | 
 
 | ViewEventFragment|| 
 | ---- | ------------- | 
