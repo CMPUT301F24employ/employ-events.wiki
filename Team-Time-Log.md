@@ -22,6 +22,7 @@
 
 | MM/DD/YY | Task | Time Spent |
 | -------- | ---- | ---------- |
+| 10/11/24 | Worked on screen in storyboard | 0.5 hours |
 
 ### ConRobi / Connor R.
 
