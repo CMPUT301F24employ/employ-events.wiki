@@ -14,14 +14,11 @@
 
 # Organizer
 * Includes: Home screen, Create & Manage Facility screen, Create Event screen, Event Details screen, Event QR Code screen, Entrants Map screen, Edit Event screen, Event Entrants screen, and Send Notification screen.
-
-<img width="963" alt="Screenshot 2024-10-14 at 9 41 19 PM" src="https://github.com/user-attachments/assets/7f87670b-9d33-420a-9003-492ee3f4db82">
-
+<img width="1010" alt="Screenshot 2024-10-15 at 2 44 27 PM" src="https://github.com/user-attachments/assets/8817eb9e-5990-41cd-9935-73961fcd70f5">
 
 
 # Admin
 * Includes: Admin Home screen, Admin Events List screen, Admin Event Details screen, Admin Actions dialog, Admin Users List screen, Manage Facility screen, Admin User Profile screen, Admin Images screen, and Scan QR Code screen.
-
-<img width="900" alt="Screenshot 2024-10-14 at 9 37 05 PM" src="https://github.com/user-attachments/assets/fd26440f-113f-4dcb-bf69-45609f1818d5">
+<img width="719" alt="Screenshot 2024-10-15 at 2 45 05 PM" src="https://github.com/user-attachments/assets/f17f0ae9-6065-4649-a073-fc2d5a50231d">
 
 
