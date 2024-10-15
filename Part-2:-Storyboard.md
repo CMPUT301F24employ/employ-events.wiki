@@ -8,15 +8,13 @@
 # Entrant
 * Includes: Home screen, View Notifications screen, View & Edit Profile screen, Scan QR code screen, View & Join Event from QR Code screen, View Registered Events screen, and Event Details Join & leave screen.
 
-![image](https://github.com/user-attachments/assets/062f9741-e65d-4dbf-b2a2-39e671fb5d40)
-
+<img width="726" alt="Screenshot 2024-10-14 at 9 40 08 PM" src="https://github.com/user-attachments/assets/90b8a9bb-70a5-4935-902a-a76b6f629fa4">
 
 
 # Organizer
 * Includes: Home screen, Create & Manage Facility screen, Create Event screen, Event Details screen, Event QR Code screen, Entrants Map screen, Edit Event screen, Event Entrants screen, and Send Notification screen.
 
-![image](https://github.com/user-attachments/assets/07e4a5c2-3223-4c9c-9259-f19cfcaa2bbf)
-
+<img width="963" alt="Screenshot 2024-10-14 at 9 41 19 PM" src="https://github.com/user-attachments/assets/7f87670b-9d33-420a-9003-492ee3f4db82">
 
 
 
