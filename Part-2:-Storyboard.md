@@ -22,3 +22,8 @@
 <img width="719" alt="Screenshot 2024-10-15 at 2 45 05 PM" src="https://github.com/user-attachments/assets/f17f0ae9-6065-4649-a073-fc2d5a50231d">
 
 
+# Closeups of Screens
+<img width="636" alt="Screenshot 2024-10-15 at 3 12 18 PM" src="https://github.com/user-attachments/assets/66c89d86-3a68-45d8-9e6d-eac7792a4580">
+<img width="400" alt="Screenshot 2024-10-15 at 3 13 36 PM" src="https://github.com/user-attachments/assets/7e59539a-1264-4a1e-a636-af26a8240d45">
+<img width="319" alt="Screenshot 2024-10-15 at 3 15 15 PM" src="https://github.com/user-attachments/assets/59a3e77c-6b98-4083-8b69-e5da918719da">
+<img width="331" alt="Screenshot 2024-10-15 at 3 16 34 PM" src="https://github.com/user-attachments/assets/22f12c1e-ea90-4931-8454-51fbe439725c">
