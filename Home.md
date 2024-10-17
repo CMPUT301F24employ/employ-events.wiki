@@ -11,6 +11,7 @@
 | Tina L. | tle3 |
 
 [Team Planning](https://github.com/orgs/CMPUT301F24employ/projects/1)
+[Team Time Log](https://github.com/CMPUT301F24employ/employ-events/wiki/Team-Time-Log)
 
 ***
 
