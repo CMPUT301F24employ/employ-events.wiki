@@ -29,3 +29,5 @@
 [CRC Cards](https://github.com/CMPUT301F24employ/employ-events/wiki/Part-2:-CRC-Cards)
 
 [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F24employ/employ-events/wiki/Part-2:-Storyboard)
+
+[Planned US for Halfway-Checkpoint](https://github.com/CMPUT301F24employ/employ-events/wiki/Part-2:-Planned-User-Stories-For-Halfway-CheckPoint)
