@@ -3,6 +3,8 @@
 | User Story | Description |
 |US 01.01.01 | As an entrant, I want to join the waiting list for a specific event |
 |US 01.02.01 | As an entrant, I want to provide my personal information such as name, email and optional phone number in the app |
+|US 01.04.01 | As an entrant I want to receive notification when chosen from the waiting list (when I "win" the lottery) |
+|US 01.04.02 | As an entrant I want to receive notification of not chosen on the app (when I "lose" the lottery) |
 |US 01.05.01 | As an entrant I want another chance to be chosen from the waiting list if a selected user declines an invitation to sign up |
 |US 01.05.02 | As an entrant I want to be able to accept the invitation to register/sign up when chosen to participate in an event |
 |US 01.05.03 | As an entrant I want to be able to decline an invitation when chosen to participate in an event |
