@@ -1,3 +1,6 @@
+| Entrant | |
+| ---- | ------------- |
+| User Story | Description |
 
 | Organizer | |
 | ---- | ------------- |
