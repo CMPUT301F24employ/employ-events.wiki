@@ -1,6 +1,7 @@
 
-| ---- | ------------- |
+
 | User Story | Description |
+| ---- | ------------- |
 |- US 02.01.01| As an organizer I want to create a new event and generate a unique promotional QR code that links to the event description and event poster in the app |
 |- US 02.01.02 | As an organizer I want to store hash data of the generated QR code in my database |
 |- US 02.05.02 | As an organizer I want to set the system to sample a specified number of attendees to register for the event |
