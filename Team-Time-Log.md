@@ -60,3 +60,4 @@
 | 10/12/24 | Updated Figma Screens to add in: missing Event Details Inputs/Text Views, Notifications Screen, Edit Entrant Unjoin Waiting List, Admin Actions, Scan QR, and designs of screens. Adjust Issues to updated US.| 2.5 Hours | 
 | 10/15/24 | Edit of CRC cards page | 0.5 - 1 Hour |
 | 10/16/24 | Created app and pushed to git, created profile and facility screen xmls / refactoring previous values for navigation to show facility and profile page. Created firebase and added to app and gradles. | 2.5 Hours |
+| 10/17/24 | Created edit profile UI screen / xml | 0.5 Hours |
