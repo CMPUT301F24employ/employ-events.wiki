@@ -1,3 +1,5 @@
+* US were selected based on the need for a working app for the halfway checkpoint (US is a functional requirement) and/or deemed not too difficult to implement.
+
 | Entrant | |
 | ---- | ------------- |
 | User Story | Description |
