@@ -61,3 +61,4 @@
 | 10/15/24 | Edit of CRC cards page | 0.5 - 1 Hour |
 | 10/16/24 | Created app and pushed to git, created profile and facility screen xmls / refactoring previous values for navigation to show facility and profile page. Created firebase and added to app and gradles. | 2.5 Hours |
 | 10/17/24 | Created edit profile UI screen / xml | 0.5 Hours |
+| 10/18/24 | Created Profile Class, added firebase collection "userProfiles" that creates a document with device-id as the id. A profile is auto created if it is a new device-id. Adjusted xmls and having trouble aligning the firebase info with the textviews atm. | 1.5 Hours |
