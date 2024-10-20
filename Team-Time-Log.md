@@ -47,6 +47,7 @@
 | 10/06/24 | Worked on creating CRC cards | 1hour |
 | 10/10/24 | Finished creating sketches of CRC cards | 2hours |
 | 10/14/24 | Transferred sketches of CRC cards to github and condensed the number of classes| 3hours |
+| 10/20/24 | Created Event class and began to look into how to link it to firebase| 1.5hours |
 
 ### tina-machi / Tina L.
 
