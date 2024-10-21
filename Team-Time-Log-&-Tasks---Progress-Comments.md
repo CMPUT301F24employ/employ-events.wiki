@@ -30,6 +30,7 @@
 | MM/DD/YY | Task / Progress Comments | Time Spent |
 | -------- | ---- | ---------- |
 | 10/14/24 | Created Storyboard Wiki page + grouped storyboard up by entrant, organizer, and admin + included what screens they can access | 1 Hour |
+| 10/21/24 | Working on implementing QR code scanner and generating qr codes | 1 Hour |
 
 ### jasleeng16 / Jasleen G.
 
