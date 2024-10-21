@@ -1,7 +1,7 @@
 # Time Spent By Team
 
 ## Meetings
-| MM/DD/YY | Members | Time Spent | Task |
+| MM/DD/YY | Members | Time Spent | Tasks / Progress Comments |
 | -------- | ------- | ---------- | ---- |
 | 10/03/24 | Everyone | 3 Hours | Planned everything out and laid the groundwork |
 | 10/07/24 | Connor, Jasleen, Sahara, Aasvi | 1.5 Hours | Worked on screens in the storyboard |
@@ -12,7 +12,7 @@
 ## Individual Tasks
 ### Aaronplayz14 / Aaron C.
 
-| MM/DD/YY | Task | Time Spent |
+| MM/DD/YY | Tasks / Progress Comments | Time Spent |
 | -------- | ---- | ---------- |
 | 10/07/24 | Worked on screens in the storyboard | 2 Hours |
 | 10/08/24 | Worked on screens in the storyboard | 0.5 Hours |
@@ -20,20 +20,20 @@
 
 ### Aasvi-Kochhar / Aasvi K.
 
-| MM/DD/YY | Task | Time Spent |
+| MM/DD/YY | Tasks / Progress Comments | Time Spent |
 | -------- | ---- | ---------- |
 | 10/11/24 | Worked on screen in storyboard | 0.5 hours |
 | 10/15/24 | Finalized storyboard and added closeups | 0.5 hours |
 
 ### ConRobi / Connor R.
 
-| MM/DD/YY | Task | Time Spent |
+| MM/DD/YY | Task / Progress Comments | Time Spent |
 | -------- | ---- | ---------- |
 | 10/14/24 | Created Storyboard Wiki page + grouped storyboard up by entrant, organizer, and admin + included what screens they can access | 1 Hour |
 
 ### jasleeng16 / Jasleen G.
 
-| MM/DD/YY | Task | Time Spent |
+| MM/DD/YY | Task / Progress Comments | Time Spent |
 | -------- | ---- | ---------- |
 | 10/07/24 | Worked on storyboard screens on Figma| 1.5 Hours |
 | 10/09/24 | Worked on storyboard screens on Figma| 0.5 Hours |
@@ -41,7 +41,7 @@
 
 ### saharaKaulPersonal / Sahara K.
 
-| MM/DD/YY | Task | Time Spent |
+| MM/DD/YY | Task / Progress Comments | Time Spent |
 | -------- | ---- | ---------- |
 | 10/04/24 | Started creating CRC cards | 1hour |
 | 10/06/24 | Worked on creating CRC cards | 1hour |
@@ -51,7 +51,7 @@
 
 ### tina-machi / Tina L.
 
-| MM/DD/YY | Task | Time Spent |
+| MM/DD/YY | Task / Progress Comments | Time Spent |
 | -------- | ---- | ---------- |
 | 10/01/24 | Create US's into Issues, Create Backlog (Team Planning), Create Wiki Home + Product Backlog Page| 3 Hours |
 | 10/04/24 | Work on a few Storyboard screens | 1 Hour |
