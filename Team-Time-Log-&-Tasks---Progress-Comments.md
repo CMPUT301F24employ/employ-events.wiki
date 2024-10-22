@@ -1,11 +1,12 @@
 # Time Spent By Team
 
 ## Meetings
-| MM/DD/YY | Members | Time Spent | Tasks / Progress Comments |
+| MM/DD/YY | Members | Time Spent | Meeting Notes |
 | -------- | ------- | ---------- | ---- |
 | 10/03/24 | Everyone | 3 Hours | Planned everything out and laid the groundwork |
 | 10/07/24 | Connor, Jasleen, Sahara, Aasvi | 1.5 Hours | Worked on screens in the storyboard |
-| 10/16/24 | Everyone | .5 Hours | Discussed which user stories to complete for half-way checkpoint |
+| 10/16/24 | Everyone | 0.5 Hours | Discussed which user stories to complete for half-way checkpoint |
+| 10/22/24 | Everyone | 0.5 Hours | |
 
 
 
