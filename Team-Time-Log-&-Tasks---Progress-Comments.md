@@ -24,7 +24,7 @@
 | -------- | ---- | ---------- |
 | 10/11/24 | Worked on screen in storyboard | 0.5 hours |
 | 10/15/24 | Finalized storyboard and added closeups | 0.5 hours |
-| 10/21/24 | Worked on the classes for the organizer being able to see entrants in the waiting list, created the XML for the entrants in the waiting list, and added an events collection and waiting list subcollection in Firebase |
+| 10/21/24 | Worked on the classes for the organizer being able to see entrants in the waiting list, created the XML for the entrants in the waiting list, and added an events collection and waiting list subcollection in Firebase | 4 hours |
 
 ### ConRobi / Connor R.
 
