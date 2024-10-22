@@ -49,7 +49,7 @@
 | 10/10/24 | Finished creating sketches of CRC cards | 2hours |
 | 10/14/24 | Transferred sketches of CRC cards to github and condensed the number of classes| 3hours |
 | 10/20/24 | Created Event class and began to look into how to link it to firebase| 1.5hours |
-| 10/21/24 | Created AddEventFragment and implemented it. Have yet to figure out how to link events to data base. Worked on implementing a date and time getter.| 3.5hours |
+| 10/21/24 | Created AddEventFragment and implemented it. Have yet to figure out how to link events to data base. Worked on implementing a date and time getter. Started working on implementing organizer ID in event, and figuring out how to add event to database using that ID, as well as figuring out how to get ID from user in AddEvent. Once finished, going to begin working on implementing edit event.| 4.5hours |
 
 ### tina-machi / Tina L.
 
