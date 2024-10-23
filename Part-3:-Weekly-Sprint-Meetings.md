@@ -11,7 +11,7 @@
 ### tina-machi / Tina L.
 | MM/DD/YY | What was done | What will do in Coming week | 
 | -------- | ---------- | ---- |
-| 10/22/24 |  ... | Write test cases and documentation for related Profile codes. |
+| 10/22/24 |  ... | Write test cases and documentation for related Profile codes. Work on uploading images. |
 
 ### saharaKaulPersonal / Sahara K.
 
