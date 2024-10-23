@@ -6,7 +6,7 @@
 ### Aasvi-Kochhar / Aasvi K.
 | MM/DD/YY | What was done | What will do in Coming week | 
 | -------- | ---------- | ---- |
-| 10/22/24 |  ... | Implementing Waiting list, help Sahara on organizers events page. |
+| 10/22/24 |  ... | Implementing Waiting list, help Sahara on organizers events page. Test cases and documentation.  |
 
 ### tina-machi / Tina L.
 | MM/DD/YY | What was done | What will do in Coming week | 
