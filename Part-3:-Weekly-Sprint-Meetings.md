@@ -17,7 +17,7 @@
 
 | MM/DD/YY | What was done | What will do in Coming week | 
 | -------- | ---------- | ---- |
-| 10/22/24 |  AddEventFragment ALMOST fully implemented as well as Event class created. | ... |
+| 10/22/24 |  AddEventFragment ALMOST fully implemented as well as Event class created. | Adjust CRC Cards from feedback. |
 
 ### jasleeng16 / Jasleen G.
 | MM/DD/YY | What was done | What will do in Coming week | 
@@ -27,7 +27,7 @@
 ### Aaronplayz14 / Aaron C.
 | MM/DD/YY | What was done | What will do in Coming week | 
 | -------- | ---------- | ---- |
-| 10/22/24 |  ... | ... |
+| 10/22/24 |  ... | Adjust storyboards from feedback. |
 
 ### ConRobi / Connor R.
 | MM/DD/YY | What was done | What will do in Coming week | 
