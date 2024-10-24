@@ -12,3 +12,7 @@
 ### 4. Tool Use
 * Added github usernames to team members table
 <img src = "https://github.com/user-attachments/assets/c2928f52-cc91-40e5-a098-06e718673531" width = 500>
+
+
+* Added a [Weekly Sprint Meetings](https://github.com/CMPUT301F24employ/employ-events/wiki/Part-3:-Weekly-Sprint-Meetings) page.
+<img src = "https://github.com/user-attachments/assets/55608cf8-9b01-4911-aced-202ffc6845fa" width = 500>
