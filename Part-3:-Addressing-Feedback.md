@@ -1,4 +1,4 @@
-# Feedback
+# Addressing Feedback
 
 ### 1. Product Backlog
 * Removed "user-stories" label and replaced it with "entrant", "organizer", and "admin".
