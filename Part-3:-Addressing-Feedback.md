@@ -8,7 +8,7 @@
 
 
 ### 4. Tool Use
-* Added github usernames to team members table
+* Added github usernames to team members table.
 <img src = "https://github.com/user-attachments/assets/c2928f52-cc91-40e5-a098-06e718673531" width = 350>
 
 
