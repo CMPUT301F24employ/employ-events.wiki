@@ -10,7 +10,7 @@
 ### tina-machi / Tina L.
 | MM/DD/YY | What was done | What will do in Coming week | 
 | -------- | ---------- | ---- |
-| 10/22/24 |  ... | Write test cases and documentation for related Profile codes. Work on uploading images. Work on feedback from part 2 for part 3 (backlog, feedback page, ) |
+| 10/22/24 |  Created Firebase and "userProfiles" collection. Created Profile UI and implemented backend. | Write test cases and documentation for related Profile codes. Work on uploading images. Work on feedback from part 2 for part 3 (backlog, feedback page, ) |
 
 ### saharaKaulPersonal / Sahara K.
 
