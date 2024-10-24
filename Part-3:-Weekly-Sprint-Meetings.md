@@ -1,6 +1,6 @@
 | MM/DD/YY | Members | Time Spent | What was Discussed | 
 | -------- | ------- | ---------- | ---- |
-| 10/22/24 | Everyone | 1 hour | 1. Update project 2 based on feedback. Add user story numbers to storyboards and make pictures more legible. Add labels to arrows. Adjust screens to what we need / don't need. Start writing tests and documentation for the code. 2. By next week everyone should have something tangible. Improve looks - tart looking at other apps for design, and look into materials UI. |
+| 10/22/24 | Everyone | 1 hour | Update project 2 based on feedback: Add US numbers, label arrows on storyboards, and provide PNGs. Start writing tests and documentation for the current code. By next week everyone should have something tangible. Improve cosmetics: Refer to existing apps for inspiration and look into materials UI. Individual tasks for the week: Described in each member's tables below. |
 
 ### Aasvi-Kochhar / Aasvi K.
 | MM/DD/YY | What was done | What will do in Coming week | 
