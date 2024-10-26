@@ -1,5 +1,5 @@
 # Addressing Feedback
-
+* We are unable to find out why the picture is blurry when zooming in even when using PNG format. However, we have added actions to the arrows and US labels.
 <img src = "https://github.com/user-attachments/assets/fd297307-c3fa-448f-8e8f-ada34f3c9182">
 
 ### 1. Product Backlog
