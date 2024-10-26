@@ -1,7 +1,6 @@
 # Addressing Feedback
 
-
-![Capture](https://github.com/user-attachments/assets/fd297307-c3fa-448f-8e8f-ada34f3c9182)
+<img src = "https://github.com/user-attachments/assets/fd297307-c3fa-448f-8e8f-ada34f3c9182">
 
 ### 1. Product Backlog
 * Removed "user-stories" label and replaced it with "entrant", "organizer", and "admin".
