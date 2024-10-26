@@ -1,6 +1,6 @@
 # Addressing Feedback
 
-<iframe style="border: 1px solid rgba(0, 0, 0, 0.1);" width="800" height="450" src="https://embed.figma.com/design/ApluJ6r6zBA36WVPx340OC/CMPUT301-part-2-storyboard?node-id=0-1&embed-host=share" allowfullscreen></iframe>
+<img src = "https://embed.figma.com/design/ApluJ6r6zBA36WVPx340OC/CMPUT301-part-2-storyboard?node-id=0-1&embed-host=share">
 
 
 ### 1. Product Backlog
