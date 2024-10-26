@@ -1,13 +1,13 @@
 # Addressing Feedback
-* We are unable to find out why the picture is blurry when zooming in even when using PNG format. However, we have added actions to the arrows and US labels.
-<img src = "https://github.com/user-attachments/assets/fd297307-c3fa-448f-8e8f-ada34f3c9182">
 
 ### 1. Product Backlog
 * Removed "user-stories" label and replaced it with "entrant", "organizer", and "admin".
 
 <img src = "https://github.com/user-attachments/assets/882eac02-0442-4ec0-8dd6-c9b375a247a2" width = 350>
 
-
+### 2. Storyboard
+* We are unable to find out why the picture is blurry when zooming in even when using PNG format. However, we have added actions to the arrows and US labels.
+<img src = "https://github.com/user-attachments/assets/fd297307-c3fa-448f-8e8f-ada34f3c9182">
 
 ### 4. Tool Use
 * Added github usernames to team members table.
