@@ -1,7 +1,7 @@
 # Addressing Feedback
 
-<img src = "https://embed.figma.com/design/ApluJ6r6zBA36WVPx340OC/CMPUT301-part-2-storyboard?node-id=0-1&embed-host=share">
 
+![Capture](https://github.com/user-attachments/assets/fd297307-c3fa-448f-8e8f-ada34f3c9182)
 
 ### 1. Product Backlog
 * Removed "user-stories" label and replaced it with "entrant", "organizer", and "admin".
