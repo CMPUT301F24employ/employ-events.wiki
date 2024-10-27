@@ -1,6 +1,7 @@
 # Entire Storyboard
 * The arrow transitions are colour-coded: (blue for entrant, green for organizer, and red for administrator)
-<img width="1430" alt="Screenshot 2024-10-15 at 2 42 06 PM" src="https://github.com/user-attachments/assets/74a89ec6-5b1b-4cb2-b828-0c3b006c0579">
+![CMPUT301 part 2 storyboard](https://github.com/user-attachments/assets/8a74fec0-e558-4020-b881-88a7e50f17fc)
+
 
 
 # Entire Storyboard Without Arrows
