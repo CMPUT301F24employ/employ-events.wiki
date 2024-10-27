@@ -1,34 +1,34 @@
-| MM/DD/YY | Members | Time Spent | What was Discussed | 
+| Meeting Date | Members | Time Spent | What was Discussed | 
 | -------- | ------- | ---------- | ---- |
 | 10/22/24 | Everyone | 1 hour | Update project 2 based on feedback: Add US numbers, label arrows on storyboards, and provide PNGs. Start writing tests and documentation for the current code. By next week everyone should have something tangible. Improve cosmetics: Refer to existing apps for inspiration and look into materials UI. Individual tasks for the week: Described in each member's tables below. |
 
 ### Aasvi-Kochhar / Aasvi K.
-| MM/DD/YY | What was done | What will do in Coming week | 
+| Meeting Date | What was done | What will do in Coming week | 
 | -------- | ---------- | ---- |
 | 10/22/24 |  ... | Implementing Waiting list, help Sahara on organizers events page. Test cases and documentation.  |
 
 ### tina-machi / Tina L.
-| MM/DD/YY | What was done | What will do in Coming week | 
+| Meeting Date | What was done | What will do in Coming week | 
 | -------- | ---------- | ---- |
 | 10/22/24 |  Created Firebase and "userProfiles" collection. Created Profile UI and implemented backend. | Write test cases and documentation for related Profile codes. Work on uploading images (US 01.03.01). Work on feedback from part 2 for part 3 (backlog, feedback page). Work on Profiles and device_id (US 01.07.01, US 01.02.02, US 01.02.01). |
 
 ### saharaKaulPersonal / Sahara K.
 
-| MM/DD/YY | What was done | What will do in Coming week | 
+| Meeting Date | What was done | What will do in Coming week | 
 | -------- | ---------- | ---- |
 | 10/22/24 |  AddEventFragment ALMOST fully implemented as well as Event class created. | Adjust CRC Cards from feedback. Linking events to firebase, and implementing edit events. Test cases and documentation. |
 
 ### jasleeng16 / Jasleen G.
-| MM/DD/YY | What was done | What will do in Coming week | 
+| Meeting Date | What was done | What will do in Coming week | 
 | -------- | ---------- | ---- |
 | 10/22/24 |  ... | Event details page implementation with firebase. User views waitlsited events implementation. Test cases and documentation. |
 
 ### Aaronplayz14 / Aaron C.
-| MM/DD/YY | What was done | What will do in Coming week | 
+| Meeting Date | What was done | What will do in Coming week | 
 | -------- | ---------- | ---- |
 | 10/22/24 |  ... | Adjust storyboards from feedback. Implement create / edit facility functionality and firebase integration. Test cases and documentation. |
 
 ### ConRobi / Connor R.
-| MM/DD/YY | What was done | What will do in Coming week | 
+| Meeting Date | What was done | What will do in Coming week | 
 | -------- | ---------- | ---- |
 | 10/22/24 |  ... | QR Code integration with firebase and linking to event details. Test cases and documentation.  |
