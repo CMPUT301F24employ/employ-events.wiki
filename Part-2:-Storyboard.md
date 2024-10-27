@@ -10,17 +10,21 @@
 
 # Entrant
 * Includes: Home screen, View Notifications screen, View & Edit Profile screen, Scan QR code screen, View & Join Event from QR Code screen, View Registered Events screen, and Event Details Join & leave screen.
-<img width="586" alt="Screenshot 2024-10-15 at 2 43 37 PM" src="https://github.com/user-attachments/assets/14d7535c-95e7-49c8-957e-59b183612934">
+![CMPUT301 part 2 storyboard 4](https://github.com/user-attachments/assets/436f39e3-bb96-452c-970c-0349d7207ff8)
+
+
 
 
 # Organizer
 * Includes: Home screen, Create & Manage Facility screen, Create Event screen, Event Details screen, Event QR Code screen, Entrants Map screen, Edit Event screen, Event Entrants screen, and Send Notification screen.
-<img width="1010" alt="Screenshot 2024-10-15 at 2 44 27 PM" src="https://github.com/user-attachments/assets/8817eb9e-5990-41cd-9935-73961fcd70f5">
+![CMPUT301 part 2 storyboard](https://github.com/user-attachments/assets/5436bdb4-f06c-44cf-90d9-fef341d534d9)
+
+
 
 
 # Admin
 * Includes: Admin Home screen, Admin Events List screen, Admin Event Details screen, Admin Actions dialog, Admin Users List screen, Manage Facility screen, Admin User Profile screen, Admin Images screen, and Scan QR Code screen.
-<img width="719" alt="Screenshot 2024-10-15 at 2 45 05 PM" src="https://github.com/user-attachments/assets/f17f0ae9-6065-4649-a073-fc2d5a50231d">
+![CMPUT301 part 2 storyboard 2](https://github.com/user-attachments/assets/8f499eb0-2d2e-46fa-a2e6-c961e4469b36)
 
 
 # Closeups of Screens
