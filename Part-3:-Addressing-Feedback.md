@@ -6,8 +6,8 @@
 <img src = "https://github.com/user-attachments/assets/882eac02-0442-4ec0-8dd6-c9b375a247a2" width = 350>
 
 ### 2. Storyboard
-* We are unable to find out why the picture is blurry when zooming in even when using PNG format. However, we have added actions to the arrows and US labels.
-<img src = "https://github.com/user-attachments/assets/fd297307-c3fa-448f-8e8f-ada34f3c9182">
+* Added action labels to the arrows and labelled frames with the corresponding US on the [Storyboard](https://github.com/CMPUT301F24employ/employ-events/wiki/Part-2:-Storyboard).
+<img src = "https://github.com/user-attachments/assets/e977d6d6-7f1c-46e6-ad9f-968ebec3bcca">
 
 ### 4. Tool Use
 * Added github usernames to team members table.
