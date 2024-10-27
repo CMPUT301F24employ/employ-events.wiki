@@ -10,7 +10,8 @@
 ### tina-machi / Tina L.
 | Meeting Date | What was done | What will do in Coming week | 
 | -------- | ---------- | ---- |
-| 10/22/24 |  Created Firebase and "userProfiles" collection. Created Profile UI and implemented backend. | Write test cases and documentation for related Profile codes. Work on uploading images (US 01.03.01). Work on feedback from part 2 for part 3 (backlog, feedback page). Work on Profiles and device_id (US 01.07.01, US 01.02.02, US 01.02.01). |
+| 10/22/24 |  Created Firebase and "userProfiles" collection. Created Profile UI and implemented backend. | Write test cases and documentation for related Profile codes. Work on uploading images (US 01.03.01). Work on feedback from part 2 for part 3 (backlog, feedback page). Work on Profiles and device_id (US 01.07.01, US 01.02.02, US 01.02.01). Work on create and manage facility (US 02.01.03). |
+| 10/29/24 | Completed US 1.02.01, 1.02.02 and 1.07.01. | |
 
 ### saharaKaulPersonal / Sahara K.
 
