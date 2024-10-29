@@ -5,7 +5,8 @@
 
 
 # Entire Storyboard Without Arrows
-<img width="1385" alt="Screenshot 2024-10-15 at 1 09 46 PM" src="https://github.com/user-attachments/assets/3c010cc2-cf83-4eed-aeb8-27240c50e338">
+![CMPUT301 part 2 storyboard without Arrows](https://github.com/user-attachments/assets/2e102d94-672b-4b53-b014-ca54e758534f)
+
 
 
 # Entrant
