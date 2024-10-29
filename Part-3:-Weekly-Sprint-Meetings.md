@@ -28,6 +28,7 @@
 | Meeting Date | What was done | What will do in Coming week | 
 | -------- | ---------- | ---- |
 | 10/22/24 |  ... | Adjust storyboards from feedback. Implement create / edit facility functionality and firebase integration. Test cases and documentation. |
+| 10/27/24 |  updated storyboard | |
 
 ### ConRobi / Connor R.
 | Meeting Date | What was done | What will do in Coming week | 
