@@ -2,6 +2,18 @@
 | -------- | ------- | ---------- | ---- |
 | 10/22/24 | Everyone | 1 hour | Update project 2 based on feedback: Add US numbers, label arrows on storyboards, and provide PNGs. Start writing tests and documentation for the current code. By next week everyone should have something tangible. Improve cosmetics: Refer to existing apps for inspiration and look into materials UI. Individual tasks for the week: Described in each member's tables below. |
 
+10/29/24
+| Member | What was done | Will work on | What's blocking |
+| -------- | ------- | ---------- | ---- |
+| Aasvi | | Finish US 02.02.01 and work on 02.06.01 - 02.06.03 | |
+| Aaron | | Work on US 02.07.02 | |
+| Jasleen | | Finish 1.01.01, 1.06.01, 1.06.02 and work on 1.05.02 | |
+| Tina | | Work on US 01.03.01, US 01.03.03 | |
+| Sahara | | Finish US 2.01.01 and work on 2.05.02, 2.05.03 | |
+| Connor | |  | |
+
+
+
 ### Aasvi-Kochhar / Aasvi K.
 | Meeting Date | What was done | What will do in Coming week | 
 | -------- | ---------- | ---- |
