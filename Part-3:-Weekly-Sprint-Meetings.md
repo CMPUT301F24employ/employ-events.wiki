@@ -10,7 +10,7 @@
 | Jasleen | | Finish 1.01.01, 1.06.01, 1.06.02 and work on 1.05.02 | |
 | Tina | | Work on US 01.03.01, US 01.03.03 | |
 | Sahara | | Finish US 2.01.01 and work on 2.05.02, 2.05.03 | |
-| Connor | | Work on 2.01.02 | |
+| Connor | | Work on 2.01.02 and generating QR code in 2.01.01 | |
 
 
 
