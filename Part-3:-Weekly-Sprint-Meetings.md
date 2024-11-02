@@ -29,7 +29,7 @@
 
 | Meeting Date | What was done | What will do in Coming week | 
 | -------- | ---------- | ---- |
-| 10/22/24 |  AddEventFragment ALMOST fully implemented as well as Event class created. | Adjust CRC Cards from feedback. Linking events to firebase, and implementing edit events. Test cases and documentation. |
+| 10/22/24 |  AddEventFragment ALMOST fully implemented as well as Event class created (US 2.01.01). Added event to firebase. Also worked on the transition page from facility to view events. | Adjust CRC Cards from feedback. Linking events to firebase, and implementing edit events. Test cases and documentation. |
 
 ### jasleeng16 / Jasleen G.
 | Meeting Date | What was done | What will do in Coming week | 
