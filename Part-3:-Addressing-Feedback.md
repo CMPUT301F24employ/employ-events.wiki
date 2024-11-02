@@ -6,8 +6,8 @@
 <img src = "https://github.com/user-attachments/assets/882eac02-0442-4ec0-8dd6-c9b375a247a2" width = 350>
 
 ### 2. Storyboard
-* Uploaded images are now lossless, added action labels to the arrows and labelled frames with the corresponding US on the [Storyboard](https://github.com/CMPUT301F24employ/employ-events/wiki/Part-2:-Storyboard).
-<img src = "https://github.com/user-attachments/assets/e977d6d6-7f1c-46e6-ad9f-968ebec3bcca">
+* Revised [Storyboard](https://github.com/CMPUT301F24employ/employ-events/wiki/Part-3:-Storyboard), highlighting a lossless format and action labels.
+<img src = "https://github.com/user-attachments/assets/68c0708a-a754-4307-82d0-6848bfa258dc" width = 700>
 
 ### 4. Tool Use
 * Added github usernames to team members table.
