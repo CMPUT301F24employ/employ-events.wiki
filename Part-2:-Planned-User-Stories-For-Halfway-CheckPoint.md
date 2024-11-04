@@ -20,7 +20,7 @@
 | ---- | ------------- |
 | User Story | Description |
 |US 02.01.01| ~~As an organizer I want to create a new event and generate a unique promotional QR code that links to the event description and event poster in the app~~|
-|US 02.01.02 | As an organizer I want to store hash data of the generated QR code in my database |
+|US 02.01.02 | ~~As an organizer I want to store hash data of the generated QR code in my database~~ |
 |US 02.01.03 | ~~As an organizer, I want to create and manage my facility profile~~ |
 |US 02.02.01 |  As an organizer I want to view the list of entrants who joined my event waiting list |
 |US 02.03.01| As an organizer I want to OPTIONALLY limit the number of entrants who can join my waiting list|
