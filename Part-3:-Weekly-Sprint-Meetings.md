@@ -21,7 +21,7 @@
 | Jasleen | | | |
 | Tina | || |
 | Sahara | Finished 2.01.01, 2.05.02. Created tests for event. | Finish US 2.07.01 2.07.02, 2.05.01. .| Fire cloud messaging|
-| Connor | |  | |
+| Connor | helped finish 2.01.01, finished 2.01.02, working on 1.04.01 and 1.04.02|  | |
 
 
 ### Aasvi-Kochhar / Aasvi K.
