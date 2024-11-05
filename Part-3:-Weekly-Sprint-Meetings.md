@@ -16,12 +16,12 @@
 11/05/24
 | Member | What was done | Will work on | What's blocking |
 | -------- | ------- | ---------- | ---- |
-| Aasvi | Creating fragment for 2.07.01, 2.07.02, 2.05.01, 1.04.01, 1.04.02, 2.02.01| Finish US 02.02.01 and work on 02.06.01 - 02.06.03 | |
-| Aaron | | Work on US 02.07.02 | |
-| Jasleen | | Finish 1.01.01, 1.06.01, 1.06.02 and work on 1.05.02 | |
-| Tina | | Work on US 01.03.01, US 01.03.03 | |
+| Aasvi | Creating fragment for 2.07.01, 2.07.02, 2.05.01, 1.04.01, 1.04.02, 2.02.01| | |
+| Aaron | |  | |
+| Jasleen | | | |
+| Tina | || |
 | Sahara | Finished 2.01.01, 2.05.02. Created tests for event. | Finish US 2.07.01 2.07.02, 2.05.01. .| Fire cloud messaging|
-| Connor | | Work on 2.01.02 and generating QR code in 2.01.01 | |
+| Connor | |  | |
 
 
 ### Aasvi-Kochhar / Aasvi K.
