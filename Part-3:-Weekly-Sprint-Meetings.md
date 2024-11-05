@@ -18,7 +18,7 @@
 | -------- | ------- | ---------- | ---- |
 | Aasvi | Creating fragment for 2.07.01, 2.07.02, 2.05.01, 1.04.01, 1.04.02, 2.02.01| | |
 | Aaron | |  | |
-| Jasleen | | | |
+| Jasleen | |Test cases, javadocs, leave button | |
 | Tina | || |
 | Sahara | Finished 2.01.01, 2.05.02. Created tests for event. | Finish US 2.07.01 2.07.02, 2.05.01. .| Fire cloud messaging|
 | Connor | helped finish 2.01.01, finished 2.01.02, working on 1.04.01 and 1.04.02|  | |
