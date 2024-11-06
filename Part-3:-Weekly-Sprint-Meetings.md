@@ -2,7 +2,20 @@
 | -------- | ------- | ---------- | ---- |
 | 10/22/24 | Everyone | 1 hour | Update project 2 based on feedback: Add US numbers, label arrows on storyboards, and provide PNGs. Start writing tests and documentation for the current code. By next week everyone should have something tangible. Improve cosmetics: Refer to existing apps for inspiration and look into materials UI. Individual tasks for the week: Described in each member's tables below. |
 
-10/29/24
+From this meeting on (10/22), we scraped individual tasks and will be logging tasks here.
+
+### 1: 10/22/24
+| Member | What was done | Will work on | What's blocking |
+| -------- | ------- | ---------- | ---- |
+| Aasvi | |  | |
+| Aaron | |  | |
+| Jasleen | |  | |
+| Tina | |  | |
+| Sahara | |  | |
+| Connor | |  | |
+
+
+### 2: 10/29/24
 | Member | What was done | Will work on | What's blocking |
 | -------- | ------- | ---------- | ---- |
 | Aasvi | | Finish US 02.02.01 and work on 02.06.01 - 02.06.03 | |
@@ -12,8 +25,7 @@
 | Sahara | | Finish US 2.01.01 and work on 2.05.02, 2.05.03 | |
 | Connor | | Work on 2.01.02 and generating QR code in 2.01.01 | |
 
-
-11/05/24
+### 3: 11/05/24
 | Member | What was done | Will work on | What's blocking |
 | -------- | ------- | ---------- | ---- |
 | Aasvi | Creating fragment for 2.07.01, 2.07.02, 2.05.01, 1.04.01, 1.04.02, 2.02.01| | |
