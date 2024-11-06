@@ -28,3 +28,4 @@
 |US 02.05.02 |~~As an organizer I want to set the system to sample a specified number of attendees to register for the event~~|
 |US 02.06.01 | As an organizer I want to view a list of all chosen entrants who are invited to apply |
 |US 02.06.02 | As an organizer I want to receive a list of all the cancelled entrants |
+|US 02.06.04 | As an organizer I want to cancel entrants that did not sign up for the event |
