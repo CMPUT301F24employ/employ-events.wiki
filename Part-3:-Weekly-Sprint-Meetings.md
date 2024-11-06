@@ -28,7 +28,7 @@ From this meeting on (10/22), we scraped individual tasks and will be logging ta
 ### 3: 11/05/24
 | Member | What was done | Will work on | What's blocking |
 | -------- | ------- | ---------- | ---- |
-| Aasvi | Creating fragment for 2.07.01, 2.07.02, 2.05.01, 1.04.01, 1.04.02, 2.02.01| | |
+| Aasvi | Creating fragment for 2.07.01, 2.07.02, 2.05.01, 1.04.01, 1.04.02, 2.02.01| Finish US 02.02.02, 02.06.02, 02.06.01 | |
 | Aaron | |  | |
 | Jasleen | |Test cases, javadocs, leave button | |
 | Tina | Finished US 02.04.02, US 02.01.02. Helped finish US 1.06.01, US 01.01.01. | US 02.02.01 and test cases. | Trouble creating UI tests - errors when building |
