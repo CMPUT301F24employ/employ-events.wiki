@@ -25,7 +25,7 @@
 |US 02.03.01| ~~As an organizer I want to OPTIONALLY limit the number of entrants who can join my waiting list~~|
 |US 02.04.01 | ~~As an organizer I want to upload an event poster to provide visual information to entrants~~|
 | US 2.04.02 | ~~As an organizer I want to update an event poster to provide visual information to entrants~~ |
-|US 02.05.02 |~~As an organizer I want to set the system to sample a specified number of attendees to register for the event~~|
+|US 02.05.02 |As an organizer I want to set the system to sample a specified number of attendees to register for the event|
 |US 02.06.01 | As an organizer I want to view a list of all chosen entrants who are invited to apply |
 |US 02.06.02 | As an organizer I want to receive a list of all the cancelled entrants |
 |US 02.06.04 | As an organizer I want to cancel entrants that did not sign up for the event |
