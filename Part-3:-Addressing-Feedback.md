@@ -3,7 +3,7 @@
 ### 1. Product Backlog
 * Removed "user-stories" label and replaced it with "entrant", "organizer", and "admin". Added "halfway" label for our planned US to complete by the halfway point.
 
-<img src = "https://github.com/user-attachments/assets/bc06f809-e3d5-4d86-8d67-ddbb876860e8" width = 350>
+<img src = "https://github.com/user-attachments/assets/bc06f809-e3d5-4d86-8d67-ddbb876860e8" width = 450>
 
 ### 2. Storyboard
 * Revised [Storyboard](https://github.com/CMPUT301F24employ/employ-events/wiki/Part-3:-Storyboard), highlighting a lossless format, action labels, and enhanced cosmetics/UI.
