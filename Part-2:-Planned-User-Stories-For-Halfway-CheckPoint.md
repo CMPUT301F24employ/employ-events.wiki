@@ -1,4 +1,5 @@
 * US were selected based on the need for a working app for the halfway checkpoint (US is a functional requirement) and/or deemed not too difficult to implement.
+*11/05/2024: User stories regarding notifications were deemed too difficult to complete in time. Henceforth, we replaced them with other user stories we deemed useful and not too difficult to implement. 
 
 | Entrant | |
 | ---- | ------------- |
