@@ -1,5 +1,7 @@
 At this checkpoint, we have completed the following stories from our planned half-way checkpoint:
 Note - If it is ~~crossed out~~, it is complete.
+Completed US Count: 18
+Expected US Completed Count: 22
 
 ### Entrant
 | User Story | Description |
