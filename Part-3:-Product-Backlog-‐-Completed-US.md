@@ -1,9 +1,9 @@
 At this checkpoint, we have completed the following stories from our planned half-way checkpoint:
 Note - If it is ~~crossed out~~, it is complete.
 
-| Entrant | |
-| ---- | ------------- |
+### Entrant
 | User Story | Description |
+| ---- | ------------- |
 |US 01.01.01 | ~~As an entrant, I want to join the waiting list for a specific event~~ |
 |US 01.01.02 | ~~As an entrant, I want to leave the waiting list for a specific event~~ |
 |US 01.02.01 | ~~As an entrant, I want to provide my personal information such as name, email and optional phone number in the app~~ |
@@ -16,9 +16,9 @@ Note - If it is ~~crossed out~~, it is complete.
 |US 01.07.01 | ~~As an entrant, I want to be identified by my device, so that I don't have to use a username and password~~ |
 |US 01.08.01 | ~~As an entrant, I want to be warned before joining a waiting list that requires geolocation~~ |
 
-| Organizer | |
-| ---- | ------------- |
+### Organizer
 | User Story | Description |
+| ---- | ------------- |
 |US 02.01.01| ~~As an organizer I want to create a new event and generate a unique promotional QR code that links to the event description and event poster in the app~~|
 |US 02.01.02 | ~~As an organizer I want to store hash data of the generated QR code in my database~~ |
 |US 02.01.03 | ~~As an organizer, I want to create and manage my facility profile~~ |
