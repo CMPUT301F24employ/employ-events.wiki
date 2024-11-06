@@ -1,4 +1,5 @@
-At this checkpoint, we have completed the following stories:
+At this checkpoint, we have completed the following stories from our planned half-way checkpoint:
+Note - If it is ~~crossed out~~, it is complete.
 
 | Entrant | |
 | ---- | ------------- |
