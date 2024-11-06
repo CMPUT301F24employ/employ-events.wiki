@@ -10,7 +10,7 @@ From this meeting on (10/22), we scraped individual tasks and will be logging ta
 | Aasvi | |  | |
 | Aaron | |  | |
 | Jasleen | |  | |
-| Tina | |  | |
+| Tina |  | Work on uploading images (US 01.03.01). Work on feedback from part 2 for part 3 (backlog, feedback page). Work on Profiles and device_id (US 01.07.01, US 01.02.02, US 01.02.01). Work on create and manage facility (US 02.01.03). | |
 | Sahara | |  | |
 | Connor | |  | |
 
@@ -21,7 +21,7 @@ From this meeting on (10/22), we scraped individual tasks and will be logging ta
 | Aasvi | | Finish US 02.02.01 and work on 02.06.01 - 02.06.03 | |
 | Aaron | | Work on US 02.07.02 | |
 | Jasleen | | Finish 1.01.01, 1.06.01, 1.06.02 and work on 1.05.02 | |
-| Tina | | Work on US 01.03.01, US 01.03.03 | |
+| Tina | Completed US 1.02.01, 1.02.02 and 1.07.01, US 02.04.01, US 01.03.02, US 01.03.01, US 02.01.03, US 1.03.03 | Work on US 01.03.01, US 01.03.03 | |
 | Sahara | | Finish US 2.01.01 and work on 2.05.02, 2.05.03 | |
 | Connor | | Work on 2.01.02 and generating QR code in 2.01.01 | |
 
@@ -40,12 +40,6 @@ From this meeting on (10/22), we scraped individual tasks and will be logging ta
 | Meeting Date | What was done | What will do in Coming week | 
 | -------- | ---------- | ---- |
 | 10/22/24 |  ... | Implementing Waiting list, help Sahara on organizers events page. Test cases and documentation.  |
-
-### tina-machi / Tina L.
-| Meeting Date | What was done | What will do in Coming week | 
-| -------- | ---------- | ---- |
-| 10/22/24 |  Created Firebase and "userProfiles" collection. Created Profile UI and implemented backend. | Write test cases and documentation for related Profile codes. Work on uploading images (US 01.03.01). Work on feedback from part 2 for part 3 (backlog, feedback page). Work on Profiles and device_id (US 01.07.01, US 01.02.02, US 01.02.01). Work on create and manage facility (US 02.01.03). |
-| 10/29/24 | Completed US 1.02.01, 1.02.02 and 1.07.01, US 02.04.01, US 01.03.02, US 01.03.01, US 02.01.03, US 1.03.03 | |
 
 ### saharaKaulPersonal / Sahara K.
 
