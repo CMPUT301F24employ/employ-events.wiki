@@ -4,6 +4,7 @@
 | ---- | ------------- |
 | User Story | Description |
 |US 01.01.01 | As an entrant, I want to join the waiting list for a specific event |
+|US 01.01.02 | US 01.01.02 As an entrant, I want to leave the waiting list for a specific event |
 |US 01.02.01 | ~~As an entrant, I want to provide my personal information such as name, email and optional phone number in the app~~ |
 |US 01.02.02 | ~~As an entrant I want to update information such as name, email and contact information on my profile~~ |
 | US 01.03.01 | ~~As an entrant I want to upload a profile picture for a more personalized experience~~|
