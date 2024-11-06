@@ -10,8 +10,6 @@
 | US 01.03.01 | ~~As an entrant I want to upload a profile picture for a more personalized experience~~|
 | US 01.03.02 | ~~As an entrant I want remove profile picture if need be~~ |
 | US 01.03.03 | ~~As an entrant I want my profile picture to be deterministically generated from my profile name if I haven't uploaded a profile image yet.~~ |
-|US 01.04.01 | As an entrant I want to receive notification when chosen from the waiting list (when I "win" the lottery) |
-|US 01.04.02 | As an entrant I want to receive notification of not chosen on the app (when I "lose" the lottery) |
 |US 01.06.01 | ~~As an entrant I want to view event details within the app by scanning the promotional QR code~~ |
 |US 01.06.02 | ~~As an entrant I want to be able to be sign up for an event by scanning the QR code~~ |
 |US 01.07.01 | ~~As an entrant, I want to be identified by my device, so that I don't have to use a username and password~~ |
