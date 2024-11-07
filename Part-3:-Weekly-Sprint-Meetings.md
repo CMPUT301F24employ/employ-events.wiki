@@ -7,11 +7,11 @@ From this meeting on (10/22), we scraped individual tasks and will be logging ta
 ### 1: 10/22/24
 | Member | What was done | Will work on | What's blocking |
 | -------- | ------- | ---------- | ---- |
-| Aasvi | Worked on Storyboard / CRC Cards |  | |
-| Aaron | Worked on Storyboard |  | |
-| Jasleen | Worked on Storyboard |  | |
+| Aasvi | Worked on Storyboard / CRC Cards |   | |
+| Aaron | Worked on Storyboard | US 02.01.03 | |
+| Jasleen | Worked on Storyboard | US 01.01.01, US 01.06.01 | |
 | Tina | Worked on Backlog, Issues, Storybaord | Work on uploading images (US 01.03.01). Work on feedback from part 2 for part 3 (backlog, feedback page). Work on Profiles and device_id (US 01.07.01, US 01.02.02, US 01.02.01). Work on create and manage facility (US 02.01.03). | |
-| Sahara | Worked on CRC Cards |  | |
+| Sahara | Worked on CRC Cards | US 02.01.01, US 02.05.02 | |
 | Connor |  Worked on Storyboard | Will work on US 01.06.01, US 02.01.01, US 02.01.01 | |
 
 
