@@ -18,12 +18,12 @@ From this meeting on (10/22), we scraped individual tasks and will be logging ta
 ### 2: 10/29/24
 | Member | What was done | Will work on | What's blocking |
 | -------- | ------- | ---------- | ---- |
-| Aasvi | | Finish US 02.02.01 and work on 02.06.01 - 02.06.03 | |
+| Aasvi | | Finish US 02.02.01 and work on 02.06.01 - 02.06.03 | Having entrants on the list to test |
 | Aaron | | Work on US 02.07.02 | |
-| Jasleen | | Finish 1.01.01, 1.06.01, 1.06.02 and work on 1.05.02 | |
+| Jasleen | | Finish 1.01.01, 1.06.01, 1.06.02 and work on 1.05.02 | Having a working QR Code to get onto join event |
 | Tina | Completed US 1.02.01, 1.02.02 and 1.07.01, US 02.04.01, US 01.03.02, US 01.03.01, US 02.01.03, US 1.03.03 | Work on US 01.03.01, US 01.03.03 | |
-| Sahara | | Finish US 2.01.01 and work on 2.05.02, 2.05.03 | |
-| Connor | | Continue to work on 2.01.02 and generating QR code in 2.01.01 | QR Code storing the data |
+| Sahara | | Finish US 2.01.01 and work on 2.05.02, 2.05.03 | An event with entrants not yet made |
+| Connor | | Continue to work on 2.01.02 and generating QR code in 2.01.01 | QR Code storing the data and displaying the event page through the scan |
 
 ### 3: 11/05/24
 | Member | What was done | Will work on | What's blocking |
