@@ -1,10 +1,10 @@
-At this checkpoint, we have completed the following stories from our planned half-way checkpoint in the tables below.
+At this checkpoint, we have completed the following stories from our planned half-way checkpoint in the tables below. 
 
 Note - If it is ~~crossed out~~, it is complete.
 
-Completed US Count: 18
+Completed US Count: 22
 
-Expected US Completed Count: 22
+Expected US Completed Count: 22 (exactly halfway 44/2)
 
 ### Entrant
 | User Story | Description |
@@ -27,11 +27,11 @@ Expected US Completed Count: 22
 |US 02.01.01| ~~As an organizer I want to create a new event and generate a unique promotional QR code that links to the event description and event poster in the app~~|
 |US 02.01.02 | ~~As an organizer I want to store hash data of the generated QR code in my database~~ |
 |US 02.01.03 | ~~As an organizer, I want to create and manage my facility profile~~ |
-|US 02.02.01 |  As an organizer I want to view the list of entrants who joined my event waiting list |
+|US 02.02.01 | ~~As an organizer I want to view the list of entrants who joined my event waiting list~~ |
 |US 02.03.01| ~~As an organizer I want to OPTIONALLY limit the number of entrants who can join my waiting list~~|
 |US 02.04.01 | ~~As an organizer I want to upload an event poster to provide visual information to entrants~~|
 | US 2.04.02 | ~~As an organizer I want to update an event poster to provide visual information to entrants~~ |
 |US 02.05.02 |~~As an organizer I want to set the system to sample a specified number of attendees to register for the event~~|
-|US 02.06.01 | As an organizer I want to view a list of all chosen entrants who are invited to apply |
-|US 02.06.02 | As an organizer I want to receive a list of all the cancelled entrants |
+|US 02.06.01 |~~As an organizer I want to view a list of all chosen entrants who are invited to apply~~ |
+|US 02.06.02 |~~As an organizer I want to receive a list of all the cancelled entrants~~ |
 |US 02.06.04 | As an organizer I want to cancel entrants that did not sign up for the event |
