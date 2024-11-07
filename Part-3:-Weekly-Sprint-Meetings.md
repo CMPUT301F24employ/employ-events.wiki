@@ -18,7 +18,7 @@ From this meeting on (10/22), we scraped individual tasks and will be logging ta
 ### 2: 10/29/24
 | Member | What was done | Will work on | What's blocking |
 | -------- | ------- | ---------- | ---- |
-| Aasvi | | Finish US 02.02.01 and work on 02.06.01 - 02.06.03 | |
+| Aasvi | | Finish US 02.02.01 and work on 02.06.01 - 02.06.03 | US 02.02.01 |
 | Aaron | | Work on US 02.07.02 | |
 | Jasleen | | Finish 1.01.01, 1.06.01, 1.06.02 and work on 1.05.02 | |
 | Tina | Completed US 1.02.01, 1.02.02 and 1.07.01, US 02.04.01, US 01.03.02, US 01.03.01, US 02.01.03, US 1.03.03 | Work on US 01.03.01, US 01.03.03 | |
