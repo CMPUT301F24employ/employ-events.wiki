@@ -31,7 +31,7 @@ From this meeting on (10/22), we scraped individual tasks and will be logging ta
 | Aasvi | Creating fragment for 2.07.01, 2.07.02, 2.05.01, 1.04.01, 1.04.02, 2.02.01| Finish US 02.02.02, 02.06.02, 02.06.01 | |
 | Aaron | |  | |
 | Jasleen | |Test cases, javadocs, leave button | |
-| Tina | Finished US 02.04.02, US 02.01.02. Helped finish US 1.06.01, US 01.01.01. | US 02.02.01 and test cases. | Trouble creating UI tests - errors when building |
+| Tina | Finished US 02.04.02, US 02.01.02. Helped finish US 1.06.01, US 01.01.01. | US 02.02.01 and javadocs. | Trouble creating UI tests - errors when building |
 | Sahara | Finished 2.01.01, 2.05.02. Created tests for event. | Finish US 2.06.02, US 1.01.01, US 1.01.01| Getting unique ID for entrants. |
 | Connor | helped finish 2.01.01, finished 2.01.02, working on 1.04.01 and 1.04.02|  | |
 
@@ -41,6 +41,6 @@ From this meeting on (10/22), we scraped individual tasks and will be logging ta
 | Aasvi | | | |
 | Aaron | |  | |
 | Jasleen | || |
-| Tina |  |
+| Tina | Completed US 02.06.03, US 02.06.01, US 02.06.02, US 02.02.01 and Javadocs| | |
 | Sahara | |  |
 | Connor | |  | |
