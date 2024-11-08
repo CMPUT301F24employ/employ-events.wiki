@@ -31,6 +31,7 @@
 | 10/14/24 | Created Storyboard Wiki page + grouped storyboard up by entrant, organizer, and admin + included what screens they can access ||
 | 10/21/24 | Working on implementing QR code scanner and generating qr codes ||
 | 10/22/24 | Helped work on viewing events for a facility ||
+| 11/7/24 | Reviewing UI and Unit tests and working on tests involving qr code data ||
 
 ### jasleeng16 / Jasleen G.
 
