@@ -41,6 +41,11 @@
 | 10/07/24 | Worked on storyboard screens on Figma| |
 | 10/09/24 | Worked on storyboard screens on Figma| |
 | 10/14/24 | Worked on and edited storyboard screens on Figma. Then, uploaded them onto git.| |
+| 11/04/24 | Worked on join button and event details page| |
+| 11/05/24 | Finished implementing and testing join waitlist button and event details page| Leave button still remains and updating the registered list on the app |
+| 11/06/24 | Started UI testing for profile| |
+| 11/07/24 | Continued UI testing for profile| Issues with testing the pfp and firestore |
+| 11/08/24 | Finished UI testing for profile and added minor stuff to others| Issues with testing the pfp persist |
 
 ### saharaKaulPersonal / Sahara K.
 
