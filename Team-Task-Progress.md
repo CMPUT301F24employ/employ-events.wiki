@@ -5,6 +5,7 @@
 | 10/07/24 | Connor, Jasleen, Sahara, Aasvi | 1.5 Hours | Worked on screens in the storyboard |
 | 10/16/24 | Everyone | 0.5 Hours | Discussed which user stories to complete for half-way checkpoint |
 | 10/22/24 | Everyone | 0.5 Hours | |
+| 11/05/24 | Connor, Jasleen, Sahara, Aasvi, and Tina | ~ 4 Hours | Worked on app and fixed issues |
 
 
 ## Individual Tasks
