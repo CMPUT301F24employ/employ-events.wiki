@@ -30,7 +30,7 @@ From this meeting on (10/22), we scraped individual tasks and will be logging ta
 | -------- | ------- | ---------- | ---- |
 | Aasvi | Creating fragment for 2.07.01, 2.07.02, 2.05.01, 1.04.01, 1.04.02, 2.02.01| Finish US 02.02.02, 02.06.02, 02.06.01. After part 3 deadline: US 02.07.02, US 02.07.01, US 02.05.01 | |
 | Aaron | | Tests cases. After part 3 deadline: US 03.06.01 | |
-| Jasleen | Completed US 01.06.01, US 01.01.01, US 01.01.02, US 01.06.02 |Test cases, leave button, and UI testing. After part 3 deadline: US 02.07.02, US 02.07.01, US 02.05.01 | |
+| Jasleen | Completed US 01.06.01, US 01.01.01, and US 01.06.02 |Test cases, leave button (US 01.01.02), and UI testing. After part 3 deadline: US 02.07.02, US 02.07.01, US 02.05.01 | Issues with upload and remove while UI testing for profile |
 | Tina | Finished US 02.04.02, US 02.01.02. Helped finish US 1.06.01, US 01.01.01. | US 01.08.01, US 02.02.01 and javadocs. After part 3 deadline: US 02.02.03 | Trouble creating UI tests - errors when building |
 | Sahara | Finished 2.01.01, 2.05.02. Created tests for event. | Finish US 2.06.02, US 1.01.01, US 1.01.01. After part 3 deadline: | Getting unique ID for entrants. |
 | Connor | helped finish 2.01.01, US 01.06.01. finished 2.01.02, working on 1.04.01 and 1.04.02| Test cases. After part 3 deadline: US 02.06.04 | |
