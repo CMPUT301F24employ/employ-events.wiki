@@ -1,5 +1,5 @@
-Machi's Shawarma Party
+Machu's Tea Party
 
-<img src = "https://github.com/user-attachments/assets/351fe55f-b176-4ef2-b8ba-d95f9c94f399" width = 300>
+<img src = "https://github.com/user-attachments/assets/0f368a5a-a01c-48cf-8819-884f56d044ae" width = 300>
 
 ***
