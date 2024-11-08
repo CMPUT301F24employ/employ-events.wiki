@@ -9,7 +9,7 @@ From this meeting on (10/22), we scraped individual tasks and will be logging ta
 | -------- | ------- | ---------- | ---- |
 | Aasvi | Worked on Storyboard / CRC Cards |  US 02.02.01 | |
 | Aaron | Worked on Storyboard | US 02.01.03 | |
-| Jasleen | Worked on Storyboard | US 01.01.01, US 01.06.01 | |
+| Jasleen | Worked on Storyboard | Will work on US 01.01.01, US 01.06.01, US 01.06.02, US 01.01.02 | |
 | Tina | Worked on Backlog, Issues, Storybaord | Work on uploading images (US 01.03.01). Work on feedback from part 2 for part 3 (backlog, feedback page). Work on Profiles and device_id (US 01.07.01, US 01.02.02, US 01.02.01). Work on create and manage facility (US 02.01.03). | |
 | Sahara | Worked on CRC Cards | US 02.01.01, US 02.05.02 | |
 | Connor |  Worked on Storyboard | Will work on US 01.06.01, US 02.01.01, US 02.01.01 | |
@@ -20,7 +20,7 @@ From this meeting on (10/22), we scraped individual tasks and will be logging ta
 | -------- | ------- | ---------- | ---- |
 | Aasvi | | Finish US 02.02.01 and work on 02.06.01 - 02.06.03 | Having entrants on the list to test |
 | Aaron | | Work on US 02.07.02 | |
-| Jasleen | | Finish 1.01.01, 1.06.01, 1.06.02 and work on 1.05.02 | Having a working QR Code to get onto join event |
+| Jasleen | | Finish 1.01.01, 1.06.01, 1.06.02 and work on 1.05.02 and US 01.01.02 | Having a working QR Code to get onto join event |
 | Tina | Completed US 1.02.01, 1.02.02 and 1.07.01, US 02.04.01, US 01.03.02, US 01.03.01, US 02.01.03, US 1.03.03 | Work on US 01.03.01, US 01.03.03 | |
 | Sahara | | Finish US 2.01.01 and work on 2.05.02, 2.05.03 | An event with entrants not yet made |
 | Connor | | Continue to work on 2.01.02 and generating QR code in 2.01.01 | QR Code storing the data and displaying the event page through the scan |
@@ -30,7 +30,7 @@ From this meeting on (10/22), we scraped individual tasks and will be logging ta
 | -------- | ------- | ---------- | ---- |
 | Aasvi | Creating fragment for 2.07.01, 2.07.02, 2.05.01, 1.04.01, 1.04.02, 2.02.01| Finish US 02.02.02, 02.06.02, 02.06.01. After part 3 deadline: US 02.07.02, US 02.07.01, US 02.05.01 | |
 | Aaron | | Tests cases. After part 3 deadline: US 03.06.01 | |
-| Jasleen | Completed US 01.06.01, US 01.01.01, US 01.01.02, US 01.06.02 |Test cases, javadocs, leave button. After part 3 deadline:  | |
+| Jasleen | Completed US 01.06.01, US 01.01.01, US 01.01.02, US 01.06.02 |Test cases, leave button, and UI testing. After part 3 deadline: US 02.07.02, US 02.07.01, US 02.05.01 | |
 | Tina | Finished US 02.04.02, US 02.01.02. Helped finish US 1.06.01, US 01.01.01. | US 01.08.01, US 02.02.01 and javadocs. After part 3 deadline: US 02.02.03 | Trouble creating UI tests - errors when building |
 | Sahara | Finished 2.01.01, 2.05.02. Created tests for event. | Finish US 2.06.02, US 1.01.01, US 1.01.01. After part 3 deadline: | Getting unique ID for entrants. |
 | Connor | helped finish 2.01.01, US 01.06.01. finished 2.01.02, working on 1.04.01 and 1.04.02| Test cases. After part 3 deadline: US 02.06.04 | |
