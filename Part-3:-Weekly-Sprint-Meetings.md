@@ -38,9 +38,9 @@ From this meeting on (10/22), we scraped individual tasks and will be logging ta
 ### 4: 11/19/24
 | Member | What was done | Will work on | What's blocking |
 | -------- | ------- | ---------- | ---- |
-| Aasvi | | | |
+| Aasvi | | Will start with Sahara: US 02.05.01, 02.07.01, 02.07.02, 02.07.03.| |
 | Aaron | Completed facility and event testing, some UML |  | |
 | Jasleen|  || |
-| Tina | Completed US 02.06.03, US 02.06.01, US 02.06.02, US 02.02.01, US 01.08.01 and some Javadocs| | |
-| Sahara | |  |
+| Tina | Completed US 02.06.03, US 02.06.01, US 02.06.02, US 02.02.01, US 01.08.01 and some Javadocs| Will start US 02.02.02, 02.02.03. | |
+| Sahara | | Will start with Aasvi: US 02.05.01, 02.07.01, 02.07.02, 02.07.03. | |
 | Connor | |  | |
