@@ -44,3 +44,14 @@ From this meeting on (10/22), we scraped individual tasks and will be logging ta
 | Tina | Completed US 02.06.03, US 02.06.01, US 02.06.02, US 02.02.01, US 01.08.01 and some Javadocs| Will start US 02.02.02, 02.02.03. | |
 | Sahara | | Will start with Aasvi: US 02.05.01, 02.07.01, 02.07.02, 02.07.03. | |
 | Connor | | Will start with Jasleen: US 03.01.01, 03.04.01, 03.05.01, 03.03.02. | |
+
+### 4: 11/26/24
+| Member | What was done | Will work on | What's blocking |
+| -------- | ------- | ---------- | ---- |
+| Aasvi | | | |
+| Aaron | |  | |
+| Jasleen|  |  | |
+| Tina | | | |
+| Sahara | |  | |
+| Connor | |  | |
+
