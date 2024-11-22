@@ -54,4 +54,3 @@ From this meeting on (10/22), we scraped individual tasks and will be logging ta
 | Tina | | | |
 | Sahara | |  | |
 | Connor | |  | |
-
