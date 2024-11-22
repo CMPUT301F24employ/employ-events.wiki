@@ -51,6 +51,6 @@ From this meeting on (10/22), we scraped individual tasks and will be logging ta
 | Aasvi | | | |
 | Aaron | |  | |
 | Jasleen|  |  | |
-| Tina | | | |
+| Tina | Completed US 02.02.02, US 02.02.03| | |
 | Sahara | |  | |
 | Connor | |  | |
