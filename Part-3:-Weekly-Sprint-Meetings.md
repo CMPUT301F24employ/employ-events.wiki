@@ -51,6 +51,6 @@ From this meeting on (10/22), we scraped individual tasks and will be logging ta
 | Aasvi | | | |
 | Aaron | |  | |
 | Jasleen|  |  | |
-| Tina | Completed US 02.02.02, US 02.02.03. Took shorter than expected so I also took on and completed / helped complete: US 02.05.03, US 02.06.04, US 01.05.01| | |
+| Tina | Completed US 02.02.02, US 02.02.03. Took shorter than expected so I also took on and completed / helped complete: US 02.05.03, US 02.06.04, US 01.05.01, US 01.05.03, US 01.05.02 | | |
 | Sahara | |  | |
 | Connor | |  | |
