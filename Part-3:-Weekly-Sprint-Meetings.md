@@ -50,7 +50,7 @@ From this meeting on (10/22), we scraped individual tasks and will be logging ta
 | -------- | ------- | ---------- | ---- |
 | Aasvi | | | |
 | Aaron | |  | |
-| Jasleen|  |  | |
+| Jasleen| Completed US 03.05.01 and almost finished US 03.02.01 | Will continue to work on US 03.02.01, comments, javadocs, and testing | issues creating a profile and facility right after deleting one |
 | Tina | Completed US 02.02.02, US 02.02.03. Took shorter than expected so I also took on and completed / helped complete: US 02.05.03, US 02.06.04, US 01.05.01, US 01.05.03, US 01.05.02 | Enhancing UI and finding / fixing bugs, implement home screen. | |
 | Sahara | Got notifications to send | Finish all notification user stories (2.05.01, 2.07.01, 2.07.02, 2.07.03  | getting permissions|
 | Connor | Completed US 3.04.01 and 3.01.01 to browse and delete all events. Also helped with retrieving entrants from an event and sending notifications to them.|  | |
