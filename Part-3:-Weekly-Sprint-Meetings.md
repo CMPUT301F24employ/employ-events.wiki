@@ -42,7 +42,7 @@ From this meeting on (10/22), we scraped individual tasks and will be logging ta
 | Aaron | Completed facility and event testing, some UML | Will start US 03.03.01, US 03.06.01 | |
 | Jasleen|  | Will start with Connor: US 03.01.01, 03.04.01, 03.05.01, 03.03.02. | |
 | Tina | Completed US 02.06.03, US 02.06.01, US 02.06.02, US 02.02.01, US 01.08.01 and some Javadocs| Will start US 02.02.02, 02.02.03. | |
-| Sahara | | Will start with Aasvi: US 02.05.01, 02.07.01, 02.07.02, 02.07.03. | |
+| Sahara |Finished 2.01.01, 2.05.02, as well as worked on UI tests and the UML. | Will start with Aasvi: US 02.05.01, 02.07.01, 02.07.02, 02.07.03. | No more FCM|
 | Connor | | Will start with Jasleen: US 03.01.01, 03.04.01, 03.05.01, 03.03.02. | |
 
 ### 4: 11/26/24
@@ -52,5 +52,5 @@ From this meeting on (10/22), we scraped individual tasks and will be logging ta
 | Aaron | |  | |
 | Jasleen|  |  | |
 | Tina | Completed US 02.02.02, US 02.02.03. Took shorter than expected so I also took on and completed / helped complete: US 02.05.03, US 02.06.04, US 01.05.01, US 01.05.03, US 01.05.02 | | |
-| Sahara | |  | |
+| Sahara | Got notifications to send | Finish all notification user stories (2.05.01, 2.07.01, 2.07.02, 2.07.03  | getting permissions|
 | Connor | |  | |
