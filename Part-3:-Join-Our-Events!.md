@@ -1,1 +1,1 @@
-Event
+< Previous Events Have Been Deleted >
