@@ -45,7 +45,7 @@ From this meeting on (10/22), we scraped individual tasks and will be logging ta
 | Sahara |Finished 2.01.01, 2.05.02, as well as worked on UI tests and the UML. | Will start with Aasvi: US 02.05.01, 02.07.01, 02.07.02, 02.07.03. | No more FCM|
 | Connor | Worked on QR code test | Will start with Jasleen: US 03.01.01, 03.04.01, 03.05.01, 03.03.02. | Scanning and generating QR code for firebase |
 
-### 4: 11/26/24
+### 4: 11/26/24 - 12/02/24 (Last weekly sprint meeting before demo. This will include tasks done after.) 
 | Member | What was done | Will work on | What's blocking |
 | -------- | ------- | ---------- | ---- |
 | Aasvi | Helped Sahara a little, and worked on notification permission | Help with finishing all notification user stories (2.05.01, 2.07.01, 2.07.02, 2.07.03) | |
