@@ -2,7 +2,8 @@
 ***
 
 # Addressing Feedback
-
+* [Sprint Meetings Tracker](https://github.com/CMPUT301F24employ/employ-events/wiki/Part-3:-Weekly-Sprint-Meetings) have been updated to fill in missing slots.
+* Added @author tags to Javadocs.
 
 
 ***
