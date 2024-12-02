@@ -59,9 +59,9 @@ From this meeting on (10/22), we scraped individual tasks and will be logging ta
 ### What was done after 11/26/24 and before due date & demo
 | Member | What was done |
 | -------- | ------- |
-| Aasvi | |
+| Aasvi | Helped with UML diagram and notifications, like notification permission, and did javadocs |
 | Aaron |Admin Image & Facility UI Test. Javadoc Comments on Admin Image Files.|
 | Jasleen | |
 | Tina | Invitations UI Test, Notification Unit Test, Home Screen implementation & UI, US 01.04.01, US 01.04.02, US 01.04.03. Enhanced UI in some parts and increased documentation. Reorganized files to mvvm style. |
-| Sahara | Finished UML diagram, finished Notifications & implementation for 2.05.01, 2.07.01, 2.07.02,, 2.07.03. Added some dodcumentation|
+| Sahara | Finished UML diagram, finished Notifications & implementation for 2.05.01, 2.07.01, 2.07.02,, 2.07.03. Added some documentation |
 | Connor | |
