@@ -5,13 +5,19 @@
 <img src = "https://github.com/user-attachments/assets/4a076675-4a1c-4857-ab3f-90e047a149bc" width = 200>
 <img src = "https://github.com/user-attachments/assets/4b6f0070-a66c-4a81-bd58-8ce64ad90356" width = 200>
 <img src = "https://github.com/user-attachments/assets/c51da9a4-28f1-4ea3-adf1-0dcf97b7a437" width = 200>
+<img src = "https://github.com/user-attachments/assets/ee1cd2f2-a960-42a2-b32e-98e2fdcb89d8" width = 200>
+<img src = "https://github.com/user-attachments/assets/fcdb8c91-e6ce-4fd8-90ef-3fa274c24ef2" width = 200>
 
 
 ***
 ## Entrants
 <img src = "https://github.com/user-attachments/assets/92dc0251-821e-4764-9116-2f9ca1de7d58" width = 200>
-
-
+<img src = "https://github.com/user-attachments/assets/2ff2a234-c7ac-425d-a938-8440fd1ca713" width = 200>
+<img src = "https://github.com/user-attachments/assets/695532a4-15fb-4eac-8069-756d064b7d96" width = 200>
+<img src = "https://github.com/user-attachments/assets/38bf3869-2ea9-4f13-bd96-4c8abb1e1e84" width = 200>
+<img src = "https://github.com/user-attachments/assets/09cf450d-b5f4-413a-b4eb-102984023c69" width = 200>
+<img src = "https://github.com/user-attachments/assets/590b4ca8-aff6-4258-a7c8-5b215a0a0ff5" width = 200>
+<img src = "https://github.com/user-attachments/assets/a174d8c0-f721-4d8c-8a91-bfc891b28403" width = 200>
 
 ***
 ## Admins
