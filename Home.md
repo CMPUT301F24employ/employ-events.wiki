@@ -54,3 +54,6 @@
 
 [Join Our Events](https://github.com/CMPUT301F24employ/employ-events/wiki/Part-3:-Join-Our-Events!)
 
+### Part 4:
+[Deliverables](https://github.com/CMPUT301F24employ/employ-events/wiki/Part-4:-Deliverables)
+[Final Product Highlights](https://github.com/CMPUT301F24employ/employ-events/wiki/Part-4:-Final-Product-Highlights)
