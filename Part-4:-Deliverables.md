@@ -10,9 +10,11 @@
 
 ***
 # Object-Oriented Design - UML
-
+![New UML](https://github.com/user-attachments/assets/0f0ef04e-4c03-424c-a026-4e7653de8928)
 
 ***
+
+
 # Product Backlog
 * All US are complete! Each US (issue) has assignees indicating who mainly completed the task. 
 <img src = "https://github.com/user-attachments/assets/ac204343-5e7d-4be7-ab1d-ae90ea7dfdc9" width = 700>
