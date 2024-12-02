@@ -4,7 +4,7 @@
 # Addressing Feedback
 * [Sprint Meetings Tracker](https://github.com/CMPUT301F24employ/employ-events/wiki/Part-3:-Weekly-Sprint-Meetings) have been updated to fill in missing slots.
 * Added @author tags to Javadocs and increased documentation.
-* Separate UI and model classes
+* Separate UI and model classes:
 <img src = "https://github.com/user-attachments/assets/ebcbe917-e730-4aa2-bab0-a9bbf38b1989" width = 250 >
 
 
