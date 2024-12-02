@@ -63,5 +63,5 @@ From this meeting on (10/22), we scraped individual tasks and will be logging ta
 | Aaron |Admin Image & Facility UI Test. Javadoc Comments on Admin Image Files.|
 | Jasleen | |
 | Tina | Invitations UI Test, Notification Unit Test, Home Screen implementation & UI, US 01.04.01, US 01.04.02, US 01.04.03. Enhanced UI in some parts and increased documentation. Reorganized files to mvvm style. |
-| Sahara | |
+| Sahara | Finished UML diagram, finished Notifications & implementation for 2.05.01, 2.07.01, 2.07.02,, 2.07.03. Added some dodcumentation|
 | Connor | |
