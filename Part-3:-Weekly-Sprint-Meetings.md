@@ -45,12 +45,23 @@ From this meeting on (10/22), we scraped individual tasks and will be logging ta
 | Sahara |Finished 2.01.01, 2.05.02, as well as worked on UI tests and the UML. | Will start with Aasvi: US 02.05.01, 02.07.01, 02.07.02, 02.07.03. | No more FCM|
 | Connor | Worked on QR code test | Will start with Jasleen: US 03.01.01, 03.04.01, 03.05.01, 03.03.02. | Scanning and generating QR code for firebase |
 
-### 4: 11/26/24 - 12/02/24 (Last weekly sprint meeting before demo. This will include tasks done after.) 
+### 4: 11/26/24 Last weekly sprint meeting before demo) 
 | Member | What was done | Will work on | What's blocking |
 | -------- | ------- | ---------- | ---- |
 | Aasvi | Helped Sahara a little, and worked on notification permission | Help with finishing all notification user stories (2.05.01, 2.07.01, 2.07.02, 2.07.03) | |
 | Aaron | Browse/Delete Images US 03.04.01, US 03.03.01. | Writing UI tests for admin: images, events, profiles. | |
 | Jasleen| Completed US 03.05.01 and almost finished US 03.02.01 | Will continue to work on US 03.02.01, comments, javadocs, and testing | issues creating a profile and facility right after deleting one |
-| Tina | Completed US 02.02.02, US 02.02.03. Took shorter than expected so I also took on and completed / helped complete: US 02.05.03, US 02.06.04, US 01.05.01, US 01.05.03, US 01.05.02, US 01.04.01, US 01.04.02, US 01.04.03. InvitationsList UI Test. | Enhancing UI and finding / fixing bugs, implement home screen. | |
+| Tina | Completed US 02.02.02, US 02.02.03. Took shorter than expected so I also took on and completed / helped complete: US 02.05.03, US 02.06.04, US 01.05.01, US 01.05.03, US 01.05.02. | Enhancing UI and finding / fixing bugs, implement home screen. | |
 | Sahara | Got notifications to send | Finish all notification user stories (2.05.01, 2.07.01, 2.07.02, 2.07.03)  | getting permissions|
 | Connor | Completed US 3.04.01 and 3.01.01 to browse and delete all events. Also helped with retrieving entrants from an event and sending notifications to them.| Will work on US 3.07.01: removing facilities that violates app policy and will try to create tests for admin user stories | |
+
+
+### What was done after 11/26/24
+| Member | What was done |
+| -------- | ------- |
+| Aasvi | |
+| Aaron | |
+| Jasleen | |
+| Tina | Invitations UI Test, Notification Unit Test, Home Screen implementation & UI, US 01.04.01, US 01.04.02, US 01.04.03. Enhanced UI in some parts and increased documentation. Reorganized files to mvvm style. |
+| Sahara | |
+| Connor | |
