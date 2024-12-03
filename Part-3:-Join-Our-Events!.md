@@ -8,6 +8,13 @@ Swimming Lesson:
 
 
 ***
+
+***
+
+***
+
+***
 Piano Lesson:
 
 ![Gs1MXYPPGvxezIbJo0Dy](https://github.com/user-attachments/assets/c2e89a2e-9de9-45ff-b7a0-c35df2063d2f)
+
